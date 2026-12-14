@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message CLIIGMPCIDH {
-	uint32 skill_depot_id = 8;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LOJADOADKGD.proto";
-
-message INACLNELNKJ {
-	repeated LOJADOADKGD OLAEHFOHIHL = 1;
-}

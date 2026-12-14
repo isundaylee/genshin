@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BMHBNOAHGAG.proto";
-
-message DGOEJEFJOLD {
-	BMHBNOAHGAG ABOGPIADFAC = 7;
-}

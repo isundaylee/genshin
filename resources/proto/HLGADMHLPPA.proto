@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KMJMKLPGPKK.proto";
-
-message HLGADMHLPPA {
-	KMJMKLPGPKK OAMKFPJBBBG = 15;
-	bool OEAAEIAEMGL = 14;
-}

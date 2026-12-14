@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message IAJOJNFLMNA {
-	uint64 guid = 2;
-	uint32 OFIPBEGGHCD = 13;
-}

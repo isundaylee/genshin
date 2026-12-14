@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-message MBNKALCPLND {
-	repeated uint32 ILJAIHIIGFB = 4;
-	uint32 GCAGMGALCJP = 13;
-	uint32 DBHIFKIIEOI = 6;
-}

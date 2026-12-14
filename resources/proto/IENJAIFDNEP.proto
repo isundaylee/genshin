@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PPBIOPOLEIB.proto";
-
-message IENJAIFDNEP {
-	repeated PPBIOPOLEIB OFMLNCIMAGH = 11;
-}

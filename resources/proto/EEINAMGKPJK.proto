@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NPPCJPHMHBM.proto";
-
-message EEINAMGKPJK {
-	NPPCJPHMHBM MMDAIFBDGLJ = 7;
-	uint64 NKCOLNAJDCA = 14;
-}

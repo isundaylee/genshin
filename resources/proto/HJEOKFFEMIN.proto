@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/EPANGOOIECN.proto";
-
-message HJEOKFFEMIN {
-	EPANGOOIECN JGEPCNMGKJN = 11;
-	int32 EJNINFFFKJP = 3;
-}

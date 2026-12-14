@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/AvatarTeam.proto";
-
-message IIFKHADBBJH {
-	repeated uint64 temp_avatar_guid_list = 1;
-	map<uint32,AvatarTeam> avatar_team_map = 10;
-}

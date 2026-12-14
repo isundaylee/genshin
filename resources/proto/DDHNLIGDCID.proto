@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JDBKONEMPDD.proto";
-
-message DDHNLIGDCID {
-	repeated JDBKONEMPDD AAEHPGKINOP = 2;
-	int32 EJNINFFFKJP = 3;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-message DBPNILFGBEM {
-	uint32 NBDADHNHGBA = 13;
-	uint32 JABGACILLEC = 1;
-	uint32 LKOFKODPMGO = 10;
-}

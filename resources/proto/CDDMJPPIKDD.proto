@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message CDDMJPPIKDD {
-	uint32 CJOKFLDEFMB = 8;
-	uint32 level = 7;
-}

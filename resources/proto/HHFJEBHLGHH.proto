@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-message HHFJEBHLGHH {
-	uint32 avatar_id = 14;
-	uint32 type = 4;
-	int32 EJNINFFFKJP = 15;
-}

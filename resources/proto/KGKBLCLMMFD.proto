@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MBIMHNFDGHN.proto";
-
-message KGKBLCLMMFD {
-	uint32 AGIDBEEINDE = 8;
-	uint32 JOMBPGCDCMD = 2;
-	MBIMHNFDGHN BELACGKAHLM = 6;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MDBOBDDHHCP.proto";
-
-message JOKPHKNIFID {
-	repeated MDBOBDDHHCP MGDFIJMHGND = 2;
-	int64 MBBKAENBCKD = 1;
-}

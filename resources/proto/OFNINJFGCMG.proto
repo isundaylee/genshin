@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/DELIIFBAPEL.proto";
-
-message OFNINJFGCMG {
-	repeated uint32 MMMCBGKHDDM = 5;
-	DELIIFBAPEL type = 1;
-}

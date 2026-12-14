@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NGBDCGMNINN.proto";
-
-message JKDLGFJJOME {
-	repeated NGBDCGMNINN MLOBACJPFEK = 11;
-	bool OHNFAANFOBO = 15;
-	uint32 LKMGMHHKKNB = 5;
-}

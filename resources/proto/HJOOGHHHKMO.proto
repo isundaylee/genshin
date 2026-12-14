@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HHLMFPOHMCH.proto";
-
-message HJOOGHHHKMO {
-	HHLMFPOHMCH PNABMFLKEMM = 9;
-	bool KJJBICGCGOJ = 2;
-}

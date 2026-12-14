@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message IJBGAOIDDAM {
-	int32 EJNINFFFKJP = 13;
-	uint64 MCPPEKNBHFK = 2;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/AODEBPFBIML.proto";
-
-message FOPFPNMJNFM {
-	repeated AODEBPFBIML IALAGDBIKKD = 8;
-}

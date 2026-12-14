@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PJJLOIPPLND.proto";
-
-message BPCLLHIDLHI {
-	repeated PJJLOIPPLND EFCDELGMMKG = 8;
-	uint32 MPNJAOCKMAH = 13;
-	uint32 BODIEJCLGMB = 2;
-}

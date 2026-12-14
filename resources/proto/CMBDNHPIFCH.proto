@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message CMBDNHPIFCH {
-	uint32 NCCPPHNNPBF = 11;
-	uint32 AGIDBEEINDE = 7;
-}

@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message NPNFLLGHMKN {
-	uint32 level = 1;
-	uint32 exp = 6;
-}

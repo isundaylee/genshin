@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/FPOEAODOHGO.proto";
-
-message BPHPDCCAEGC {
-	FPOEAODOHGO NGANCEICGHC = 2;
-	bool OMENIAMEDCE = 12;
-}

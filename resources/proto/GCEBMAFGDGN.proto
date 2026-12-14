@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message GCEBMAFGDGN {
-	uint64 guid = 14;
-	int32 EJNINFFFKJP = 6;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PropValue.proto";
-
-message KEPJHNGFNDP {
-	repeated PropValue MGDFIJMHGND = 5;
-}

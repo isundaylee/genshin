@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BFBEOAEGHHK.proto";
-
-message BLMBEDLMPCF {
-	repeated BFBEOAEGHHK OBPNKJIICNK = 8;
-	uint32 HIGAIJPFLAG = 1;
-}

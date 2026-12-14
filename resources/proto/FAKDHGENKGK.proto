@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/StoreType.proto";
-
-message FAKDHGENKGK {
-	repeated uint64 JBPMEFJKLCN = 15;
-	StoreType store_type = 12;
-}

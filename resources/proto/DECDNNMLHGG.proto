@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message DECDNNMLHGG {
-	uint32 CHNBJMEFHHB = 2;
-}

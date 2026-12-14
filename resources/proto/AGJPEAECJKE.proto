@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HFFFCNEFIKM.proto";
-
-message AGJPEAECJKE {
-	HFFFCNEFIKM JNBDBDFNPMJ = 7;
-	uint32 DNBEFLJLAMB = 2;
-	uint32 AGIDBEEINDE = 11;
-}

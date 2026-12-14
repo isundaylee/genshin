@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KDPFBLECNIK.proto";
-
-message JIJPOGLKNJJ {
-	repeated KDPFBLECNIK NHNAAIAIIIN = 15;
-	int32 EJNINFFFKJP = 3;
-}

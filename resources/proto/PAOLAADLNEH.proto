@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PICCFJIDMML.proto";
-
-message PAOLAADLNEH {
-	PICCFJIDMML JKNHPFOBGJB = 3;
-}

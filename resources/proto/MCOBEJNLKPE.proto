@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/ABPKOLENHAP.proto";
-
-message MCOBEJNLKPE {
-	ABPKOLENHAP DHICFGHANOG = 13;
-	uint32 HLKDDNGCKJN = 3;
-	uint32 MPNJAOCKMAH = 6;
-}

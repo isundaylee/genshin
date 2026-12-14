@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message KPKJCHDPJAK {
-	uint32 MPNJAOCKMAH = 5;
-}

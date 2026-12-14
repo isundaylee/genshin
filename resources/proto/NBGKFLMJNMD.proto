@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message NBGKFLMJNMD {
-	bool is_locked = 3;
-	uint32 DPLIEAGHMCO = 10;
-}

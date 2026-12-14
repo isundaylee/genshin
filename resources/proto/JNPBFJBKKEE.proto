@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IPFBOIKANCM.proto";
-
-message JNPBFJBKKEE {
-	repeated IPFBOIKANCM LDHHNGNFDGH = 15;
-	uint32 PJABEFAJBGB = 11;
-}

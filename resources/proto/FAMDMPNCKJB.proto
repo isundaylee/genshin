@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OLHEKLKENDN.proto";
-
-message FAMDMPNCKJB {
-	OLHEKLKENDN FGAEINCCKDK = 8;
-	bool JFJNDAKFJEK = 9;
-}

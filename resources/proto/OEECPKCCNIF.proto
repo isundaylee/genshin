@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message OEECPKCCNIF {
-	uint32 BGMDLPABEFA = 5;
-}

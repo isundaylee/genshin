@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-message IEHDOPPIJPO {
-	bool HNADLALNMIO = 1;
-	bool MIMGKDDGBPC = 11;
-	uint32 guid = 6;
-}

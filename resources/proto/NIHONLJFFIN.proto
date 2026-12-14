@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message NIHONLJFFIN {
-	uint32 DNBEFLJLAMB = 1;
-	int32 EJNINFFFKJP = 4;
-}

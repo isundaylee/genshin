@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LKNMMGECLJM.proto";
-
-message BBKPGDLLJHP {
-	repeated LKNMMGECLJM PNDPNMBDOKF = 4;
-	uint32 GLGGFPOKIBE = 9;
-}

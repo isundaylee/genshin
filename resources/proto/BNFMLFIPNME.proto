@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KDEHCGJAGFJ.proto";
-
-message BNFMLFIPNME {
-	KDEHCGJAGFJ FGAFONOJIPA = 7;
-	uint64 IADKLAAGLMB = 15;
-	int32 IGGNFMPHEFO = 10;
-}

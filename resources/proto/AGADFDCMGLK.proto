@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/FPHKAOPDEHN.proto";
-
-message AGADFDCMGLK {
-	FPHKAOPDEHN DPNADJBAHEM = 14;
-	uint32 IPKAAINCEMP = 15;
-	uint32 FIDDPFBIMIF = 12;
-}

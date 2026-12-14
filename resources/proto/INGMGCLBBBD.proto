@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message INGMGCLBBBD {
-	uint32 LKOFKODPMGO = 3;
-	uint32 FFHPDCIBKOD = 5;
-}

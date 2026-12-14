@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BECBKBINEBD.proto";
-
-message LOHIIHFIPLL {
-	repeated BECBKBINEBD ADONAEDIEBG = 2;
-	uint32 FBNLOHMDNHD = 9;
-}

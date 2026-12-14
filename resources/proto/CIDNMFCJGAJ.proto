@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OIEPLEJOGJC.proto";
-
-message CIDNMFCJGAJ {
-	map<uint32,OIEPLEJOGJC> NMOOCJNBEOH = 4;
-	uint32 GODOGIJJJIA = 13;
-}

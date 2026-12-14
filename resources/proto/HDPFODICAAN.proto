@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/ODCEHFPDNEK.proto";
-
-message HDPFODICAAN {
-	repeated ODCEHFPDNEK BAGJBBKNADL = 4;
-}

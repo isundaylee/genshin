@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MKDHKGKNKBO.proto";
-
-message GPAAKNLBOHD {
-	MKDHKGKNKBO JEKMEKMMIJD = 9;
-}

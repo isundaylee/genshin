@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HMBFCHKMEGD.proto";
-
-message JKBOBOHMEOE {
-	string KPIOGBMLMEM = 12;
-	HMBFCHKMEGD OOFABEHBCBH = 2;
-}

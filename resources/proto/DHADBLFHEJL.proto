@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/GPJGHADEOEN.proto";
-
-message DHADBLFHEJL {
-	GPJGHADEOEN ACPEIGEPOLD = 3;
-}

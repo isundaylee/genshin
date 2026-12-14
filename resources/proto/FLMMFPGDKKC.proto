@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OMBEIFNNEDF.proto";
-
-message FLMMFPGDKKC {
-	repeated OMBEIFNNEDF KLIKOKONAGE = 10;
-}

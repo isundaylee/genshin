@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/EINAPLINOFB.proto";
-
-message PIKDLMGGINC {
-	repeated EINAPLINOFB CLKEHKJIINL = 2;
-	bool MPFLDFDOGAI = 13;
-	uint32 HENIIKDCDPK = 15;
-}

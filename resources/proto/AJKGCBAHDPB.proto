@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MBIMHNFDGHN.proto";
-
-message AJKGCBAHDPB {
-	MBIMHNFDGHN BELACGKAHLM = 14;
-	uint32 AGIDBEEINDE = 8;
-	bool EPDMMGIMNCC = 3;
-}

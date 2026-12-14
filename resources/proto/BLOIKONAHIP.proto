@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CMHLIIJINHM.proto";
-
-message BLOIKONAHIP {
-	CMHLIIJINHM MJKAMAFCBFK = 13;
-	uint32 JFIFNGCMOAC = 7;
-}

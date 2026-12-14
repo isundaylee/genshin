@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/AvatarEquipAffixInfo.proto";
-
-message AKCEDPBKKLN {
-	AvatarEquipAffixInfo JGCFECCDGAJ = 4;
-	uint64 MEJLFKPFPGK = 11;
-}

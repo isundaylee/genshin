@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MIJLNFFDIOC.proto";
-
-message ENEDLLJPLOE {
-	repeated MIJLNFFDIOC KJCOIBDIJDM = 15;
-}

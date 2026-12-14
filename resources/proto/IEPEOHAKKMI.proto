@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message IEPEOHAKKMI {
-	uint32 HFALECCDFIF = 11;
-	uint32 MPNJAOCKMAH = 4;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KDEHCGJAGFJ.proto";
-
-message GILGDMKHMAJ {
-	repeated int32 MADGNDNLLEI = 8;
-	KDEHCGJAGFJ BNHEAFCGIJM = 15;
-	uint32 guid = 1;
-}

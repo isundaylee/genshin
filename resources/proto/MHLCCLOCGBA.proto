@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MJPKECMOIGA.proto";
-
-message MHLCCLOCGBA {
-	repeated MJPKECMOIGA FHKNGCBGDJL = 2;
-	bool FDDEHDHBABM = 6;
-}

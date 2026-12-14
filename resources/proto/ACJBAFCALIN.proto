@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-enum ACJBAFCALIN {
-	ACJBAFCALIN_LEVEL = 0;
-	ACJBAFCALIN_QUEST = 1;
-}

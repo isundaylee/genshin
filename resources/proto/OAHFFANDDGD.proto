@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KJCAFAPHGPA.proto";
-
-message OAHFFANDDGD {
-	repeated KJCAFAPHGPA CCADHOHDBGJ = 10;
-	uint32 PCEPACEOBHM = 14;
-	uint32 MKCHDHAGKKK = 5;
-}

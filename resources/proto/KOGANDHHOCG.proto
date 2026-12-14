@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JPBMHLIJINP.proto";
-
-message KOGANDHHOCG {
-	uint32 NCCPPHNNPBF = 10;
-	JPBMHLIJINP CDBFPFOJBIJ = 8;
-}

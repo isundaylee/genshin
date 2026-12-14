@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-message GAIIAABDPNB {
-	bool AFDKAABKKCC = 15;
-	bool EOGPKJNNGCA = 8;
-	uint32 avatar_id = 12;
-}

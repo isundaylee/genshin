@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BJJPIHMLNKL.proto";
-
-message MNKKFJLDCKI {
-	BJJPIHMLNKL EOPINFBDGMG = 14;
-}

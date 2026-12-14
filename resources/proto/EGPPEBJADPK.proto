@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/FPKNOKLOFHO.proto";
-
-message EGPPEBJADPK {
-	FPKNOKLOFHO NGANCEICGHC = 8;
-	uint32 FFHPDCIBKOD = 1;
-}

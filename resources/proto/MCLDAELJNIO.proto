@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MALKBOBPBGG.proto";
-
-message MCLDAELJNIO {
-	repeated MALKBOBPBGG IFLIBBIFJCC = 11;
-}

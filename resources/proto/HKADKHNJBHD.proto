@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HKHGFIHOKNC.proto";
-
-message HKADKHNJBHD {
-	repeated HKHGFIHOKNC EMFHFEGCJJB = 1;
-	repeated uint32 MHPJHMDBAOK = 12;
-}

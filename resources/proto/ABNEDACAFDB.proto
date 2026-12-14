@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message ABNEDACAFDB {
-	uint32 DNBEFLJLAMB = 1;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OMBEIFNNEDF.proto";
-
-message ENLAFOLMIOG {
-	repeated OMBEIFNNEDF LAPNPEIACNL = 3;
-	uint32 EPFCIDIKLKG = 12;
-}

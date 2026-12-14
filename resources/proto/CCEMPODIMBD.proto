@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NGLCJLEIBDH.proto";
-
-message CCEMPODIMBD {
-	NGLCJLEIBDH LFIMDGIKMMN = 15;
-	int32 EJNINFFFKJP = 6;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NFKLNNCFJLJ.proto";
-
-message MMPJPPOPGAE {
-	NFKLNNCFJLJ JIIBCMJNBPJ = 7;
-}

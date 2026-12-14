@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CKNODNHICOL.proto";
-
-message ICKFOBLBMFP {
-	repeated CKNODNHICOL BJJPECNJIJE = 3;
-	uint32 GAINCCNCANO = 15;
-	int32 EJNINFFFKJP = 2;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HDAAFCCGGFE.proto";
-
-message ANADBIMJKAP {
-	repeated HDAAFCCGGFE EKKGNBLDPEG = 12;
-}

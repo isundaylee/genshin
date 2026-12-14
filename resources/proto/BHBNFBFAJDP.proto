@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message BHBNFBFAJDP {
-	string MPMEJIBKJEO = 3;
-	uint32 avatar_id = 6;
-}

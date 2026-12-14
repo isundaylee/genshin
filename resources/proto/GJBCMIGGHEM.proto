@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/AvatarInfo.proto";
-
-message GJBCMIGGHEM {
-	repeated AvatarInfo EFCDELGMMKG = 14;
-	uint32 PMFOIANCCED = 2;
-	int32 EJNINFFFKJP = 13;
-}

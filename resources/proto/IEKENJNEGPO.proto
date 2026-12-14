@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message IEKENJNEGPO {
-	uint32 LBEINAHAHKA = 6;
-	uint32 NILALKPFCCO = 7;
-}

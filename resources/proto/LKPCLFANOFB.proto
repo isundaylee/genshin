@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/FAMDMPNCKJB.proto";
-
-message LKPCLFANOFB {
-	repeated FAMDMPNCKJB OPHEJHKGDGJ = 11;
-}

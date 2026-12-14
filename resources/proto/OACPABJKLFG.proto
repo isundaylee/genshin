@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CJGPOAMEDNG.proto";
-
-message OACPABJKLFG {
-	repeated CJGPOAMEDNG BAGJBBKNADL = 10;
-	bool MEAILAOFHPB = 1;
-	uint32 EAIPGEMKNPO = 2;
-}

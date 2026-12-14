@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BPOBBMNGMDL.proto";
-
-message LHBCJCHHNJP {
-	map<uint32,uint32> BMNFBPGHFJB = 6;
-	map<uint32,uint32> PHJJLGFFMOM = 3;
-	BPOBBMNGMDL type = 13;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NPJPIOOLOKO.proto";
-
-message FCFJDPGCOMN {
-	repeated NPJPIOOLOKO GNBHBGOILFP = 9;
-	uint32 HNMJKBEPNML = 3;
-	uint32 ANHDIMEGDLN = 2;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BACIKMLGHHN.proto";
-
-message HPBCMBFEKGO {
-	repeated BACIKMLGHHN LCBABFEJLKB = 3;
-}

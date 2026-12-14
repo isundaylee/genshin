@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IBFDCGEOEIE.proto";
-
-message MLGAPBIHENI {
-	repeated IBFDCGEOEIE IKMDADCOPEG = 14;
-}

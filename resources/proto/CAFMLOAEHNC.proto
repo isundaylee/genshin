@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MACLKMPJDCG.proto";
-
-message CAFMLOAEHNC {
-	MACLKMPJDCG MLOPMGGDDMN = 1;
-	uint32 HECLKJBBNCM = 2;
-}

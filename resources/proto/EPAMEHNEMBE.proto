@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message EPAMEHNEMBE {
-	repeated uint32 BOIPGIOFMLG = 13;
-	int32 EJNINFFFKJP = 7;
-}

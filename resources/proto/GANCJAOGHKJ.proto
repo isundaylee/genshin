@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/ALGGBJMHACE.proto";
-
-message GANCJAOGHKJ {
-	ALGGBJMHACE NGANCEICGHC = 12;
-	bool OMENIAMEDCE = 7;
-}

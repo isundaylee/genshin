@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message PHOCKFAFKCO {
-	uint32 level = 4;
-}

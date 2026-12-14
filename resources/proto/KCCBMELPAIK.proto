@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LIPHHIENHHK.proto";
-
-message KCCBMELPAIK {
-	LIPHHIENHHK GFMEKOGIHJN = 1;
-	uint32 AGIDBEEINDE = 3;
-}

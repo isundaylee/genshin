@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message AONDEIPOHCA {
-	uint32 MPNJAOCKMAH = 2;
-}

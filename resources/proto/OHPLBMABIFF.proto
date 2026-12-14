@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/DALEKDKMMBF.proto";
-
-message OHPLBMABIFF {
-	DALEKDKMMBF GIFEDGEMMMA = 1;
-}

@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message MLEABCDGBLD {
-	uint32 EAIPGEMKNPO = 6;
-}

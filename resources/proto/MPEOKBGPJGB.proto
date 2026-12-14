@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NPNJINMABLF.proto";
-
-message MPEOKBGPJGB {
-	repeated NPNJINMABLF NNGFNBCAAPI = 9;
-	uint32 HGGEHLMHKMP = 6;
-}

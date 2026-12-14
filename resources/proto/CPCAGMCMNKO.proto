@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PIMEINBAJFB.proto";
-
-message CPCAGMCMNKO {
-	repeated PIMEINBAJFB GJIHLNAEGGD = 13;
-}

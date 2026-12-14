@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IJLHHNEFLKK.proto";
-
-message OICLJPODGEG {
-	repeated IJLHHNEFLKK FBHDEIBPLDL = 4;
-}

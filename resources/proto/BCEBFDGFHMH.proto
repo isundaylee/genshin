@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JNIEHCMKPOK.proto";
-
-message BCEBFDGFHMH {
-	repeated JNIEHCMKPOK EJOLIGJLPEP = 2;
-	int32 EJNINFFFKJP = 9;
-}

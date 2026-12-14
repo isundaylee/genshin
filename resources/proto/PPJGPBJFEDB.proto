@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JKEEPGBAAFH.proto";
-
-message PPJGPBJFEDB {
-	JKEEPGBAAFH type = 9;
-	int32 MDMMNLEEMDF = 10;
-}

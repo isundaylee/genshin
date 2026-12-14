@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message EHPIIPILLCP {
-	uint32 FFHPDCIBKOD = 4;
-}

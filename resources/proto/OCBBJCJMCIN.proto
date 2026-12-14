@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OPBILCEFEJM.proto";
-
-message OCBBJCJMCIN {
-	repeated OPBILCEFEJM GJCFLJPMNAD = 11;
-}

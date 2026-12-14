@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PKGOCLIMOIG.proto";
-
-message IBLGHCFAIND {
-	repeated PKGOCLIMOIG MAOIJFFGIDE = 6;
-	bool BPDLJHGNNGD = 7;
-	uint32 MPNJAOCKMAH = 12;
-}

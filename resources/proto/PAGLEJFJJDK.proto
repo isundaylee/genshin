@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IGKLNNDNCMG.proto";
-
-message PAGLEJFJJDK {
-	map<uint64,IGKLNNDNCMG> CJENICJPFGE = 2;
-}

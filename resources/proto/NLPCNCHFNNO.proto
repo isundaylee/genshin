@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IJGINKJGDPD.proto";
-
-message NLPCNCHFNNO {
-	repeated IJGINKJGDPD IKMDADCOPEG = 11;
-	int32 EJNINFFFKJP = 14;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/GGMACIFDEBM.proto";
-
-message NACPBLGDMNE {
-	repeated GGMACIFDEBM BAGJBBKNADL = 7;
-}

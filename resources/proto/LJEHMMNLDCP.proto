@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KJDPJHLALAI.proto";
-
-message LJEHMMNLDCP {
-	KJDPJHLALAI APJDFNANBDO = 12;
-}

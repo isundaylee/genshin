@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-message HDHBLKGLPNF {
-	bool GLKNGDDNOCN = 3;
-	bool BDCBLNLCAGE = 1;
-	uint32 MPNJAOCKMAH = 8;
-	uint32 MAFDJFNEPHK = 12;
-}

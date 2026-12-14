@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LHIOAJDDIPL.proto";
-
-message GIMKGCJDADA {
-	LHIOAJDDIPL PHBFOKPBFIL = 6;
-}

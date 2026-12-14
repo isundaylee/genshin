@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message GPCMIMODGBM {
-	uint32 LDDCAJJPOAH = 3;
-	uint32 COEGONFEEKD = 15;
-}

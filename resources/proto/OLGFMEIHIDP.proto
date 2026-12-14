@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IAJOJNFLMNA.proto";
-
-message OLGFMEIHIDP {
-	repeated IAJOJNFLMNA OPMJJILFLPP = 6;
-}

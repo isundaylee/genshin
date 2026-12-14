@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NDMNDBFFOGM.proto";
-
-message KIDIOMKHFMO {
-	repeated NDMNDBFFOGM IFLIBBIFJCC = 8;
-}

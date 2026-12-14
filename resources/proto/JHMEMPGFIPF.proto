@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message JHMEMPGFIPF {
-	uint32 MPNJAOCKMAH = 5;
-}

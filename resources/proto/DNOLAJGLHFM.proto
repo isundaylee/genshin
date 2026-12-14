@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/AvatarInfo.proto";
-
-message DNOLAJGLHFM {
-	AvatarInfo PIFPIOEEHKJ = 14;
-	bool ACJFJMLFJEA = 13;
-}

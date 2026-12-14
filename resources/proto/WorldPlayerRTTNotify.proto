@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PlayerRTTInfo.proto";
-
-message WorldPlayerRTTNotify {
-	repeated PlayerRTTInfo CBNMCBCHMNA = 4;
-}

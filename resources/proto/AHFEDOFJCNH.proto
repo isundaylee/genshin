@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/AHPBNFDOIPM.proto";
-
-message AHFEDOFJCNH {
-	AHPBNFDOIPM PFJGLPFAAGA = 5;
-	uint32 AGIDBEEINDE = 8;
-	uint32 NPHDPDNODMO = 13;
-}

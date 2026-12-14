@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/GGNJEOKLMJF.proto";
-
-message OOKJDBINGHA {
-	repeated GGNJEOKLMJF DCHOAFDFNEN = 6;
-	uint32 HDGMIALKFMC = 10;
-}

@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message ACKHDOIGJCC {
-	uint32 MIOLBJEPFGP = 1;
-	uint32 avatar_id = 14;
-}

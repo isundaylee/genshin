@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JPPCDGDPDBM.proto";
-
-message NAIHJDJJNNN {
-	uint32 NCCPPHNNPBF = 10;
-	JPPCDGDPDBM IMIOGMDOKCB = 5;
-	uint32 FBNLOHMDNHD = 8;
-}

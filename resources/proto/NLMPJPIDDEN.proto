@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/GJDEEPCKGPM.proto";
-
-message NLMPJPIDDEN {
-	repeated GJDEEPCKGPM AGELIHNANHP = 6;
-}

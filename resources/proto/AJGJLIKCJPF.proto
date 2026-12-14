@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NEDLFHJJONK.proto";
-
-message AJGJLIKCJPF {
-	repeated NEDLFHJJONK ONINIIHMHCP = 9;
-	string CKIECFILLBC = 13;
-	uint32 item_id = 10;
-}

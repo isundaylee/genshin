@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JCFCDCONMKB.proto";
-
-message MOKBEACHIEB {
-	repeated JCFCDCONMKB PMJGJNILMBP = 10;
-	int32 EJNINFFFKJP = 2;
-}

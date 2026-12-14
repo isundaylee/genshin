@@ -52,6 +52,10 @@ class BaseDecryptedPacket(metaclass=abc.ABCMeta):
         pass
 
     def string_summary(self) -> str:
+        # NOTE: the SceneEntity*Notify messages were dropped from the proto dump
+        # in 5.2 and are not in the trimmed proto set, so these imports cannot
+        # resolve.  Both opcodes are unmapped (-1), and raw_opcode is an unsigned
+        # 16-bit value, so neither branch is reachable.
         if self.raw_opcode == opcodes.Opcode.SceneEntityDisappearNotify.value:
             from genshin.packet.proto.SceneEntityDisappearNotify_pb2 import (
                 SceneEntityDisappearNotify,
@@ -117,6 +121,10 @@ class DecryptedPacket(BaseDecryptedPacket):
         assert self.is_compound_packet
 
         if self.raw_opcode == opcodes.Opcode.UnionCmdNotify.value:
+            # NOTE: UnionCmdNotify was dropped from the proto dump in 5.2 and is
+            # not in the trimmed proto set; the opcode is unmapped (-1) so this is
+            # unreachable.  To re-enable compound packet parsing, restore a
+            # version-appropriate UnionCmdNotify.proto and map the opcode.
             from genshin.packet.proto.UnionCmdNotify_pb2 import UnionCmdNotify
 
             pb = UnionCmdNotify()

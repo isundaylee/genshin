@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NCOCCHBFELE.proto";
-
-message LLGNJGLHJNB {
-	NCOCCHBFELE CKCFHPPCDFE = 9;
-	uint32 BDEFLCDKDBI = 7;
-}

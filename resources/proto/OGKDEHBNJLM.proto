@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/DHDEBBIPIIF.proto";
-
-message OGKDEHBNJLM {
-	DHDEBBIPIIF CKEHABLGHNN = 7;
-	uint32 MPNJAOCKMAH = 3;
-}

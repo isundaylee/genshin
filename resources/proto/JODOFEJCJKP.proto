@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/FEEMCGMMDCI.proto";
-
-message JODOFEJCJKP {
-	FEEMCGMMDCI PFELDFFPKLP = 9;
-	int32 ECIFINMNLND = 15;
-	int32 EJNINFFFKJP = 10;
-}

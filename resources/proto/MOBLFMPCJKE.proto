@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MBJEPLKJNIG.proto";
-
-message MOBLFMPCJKE {
-	repeated uint32 DMIGLEHJPDC = 4;
-	repeated MBJEPLKJNIG AAFLLAHKNJE = 12;
-}

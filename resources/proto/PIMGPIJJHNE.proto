@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MEBCHBGNFFA.proto";
-
-message PIMGPIJJHNE {
-	repeated MEBCHBGNFFA KBIADBFFPGK = 3;
-	uint32 LMPMKJJFCAI = 8;
-	int32 HANLNHAOFOM = 9;
-}

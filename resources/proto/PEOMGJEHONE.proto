@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/FDOCKHOIOBJ.proto";
-
-message PEOMGJEHONE {
-	repeated FDOCKHOIOBJ GJIHLNAEGGD = 13;
-}

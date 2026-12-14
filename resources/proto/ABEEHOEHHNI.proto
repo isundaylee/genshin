@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MCCIIKOJNIL.proto";
-
-message ABEEHOEHHNI {
-	repeated MCCIIKOJNIL ADDBLLOOPOL = 3;
-	repeated MCCIIKOJNIL JAHPPELNEDF = 5;
-}

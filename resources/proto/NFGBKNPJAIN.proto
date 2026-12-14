@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KIBLANEDMOA.proto";
-import "genshin/packet/proto/NCGPMHOIHHL.proto";
-
-message NFGBKNPJAIN {
-	repeated KIBLANEDMOA KABODNMEGEK = 5;
-	NCGPMHOIHHL OKKJCBOJAOD = 4;
-}

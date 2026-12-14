@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PBKKCEOCHEB.proto";
-
-message GPCMGDAKOEM {
-	PBKKCEOCHEB MCJCFHAIJAJ = 11;
-	uint32 IGBDOEBPPHO = 9;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OKACIFDIMDE.proto";
-
-message ALGGBJMHACE {
-	OKACIFDIMDE IMIOGMDOKCB = 15;
-	uint32 ABIMANELKOC = 3;
-}

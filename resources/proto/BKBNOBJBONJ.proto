@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message BKBNOBJBONJ {
-	uint32 level = 15;
-	uint32 CJOKFLDEFMB = 11;
-}

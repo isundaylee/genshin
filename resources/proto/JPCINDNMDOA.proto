@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message JPCINDNMDOA {
-	uint32 MPNJAOCKMAH = 15;
-}

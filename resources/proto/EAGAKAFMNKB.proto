@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JICKPPDLOHC.proto";
-
-message EAGAKAFMNKB {
-	repeated JICKPPDLOHC OPMJJILFLPP = 2;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CJCEKNNABGI.proto";
-
-message GPKDGBDPAEB {
-	CJCEKNNABGI HOLKPJJEEIM = 12;
-	uint32 OAJOOBGHAGM = 8;
-	uint32 BPJDJDFFKDH = 5;
-}

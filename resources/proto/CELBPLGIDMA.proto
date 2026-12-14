@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message CELBPLGIDMA {
-	uint32 CIFOBOKOEKM = 1;
-}

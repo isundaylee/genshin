@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PLIELHLGADJ.proto";
-
-message LCFPCBJAFDD {
-	repeated PLIELHLGADJ OCLMGGOLIEE = 3;
-	int32 EJNINFFFKJP = 14;
-}

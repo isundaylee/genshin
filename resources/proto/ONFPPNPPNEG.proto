@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CONLNJPJIDN.proto";
-
-message ONFPPNPPNEG {
-	repeated CONLNJPJIDN PNDPNMBDOKF = 14;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OIPNCINGENE.proto";
-
-message EFNCNMFNMAL {
-	repeated OIPNCINGENE AJCPNHFKAOO = 2;
-}

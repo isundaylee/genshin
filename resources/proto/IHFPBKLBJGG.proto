@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/ICANCIPFHNK.proto";
-
-message IHFPBKLBJGG {
-	ICANCIPFHNK ODPNMGFHEOM = 7;
-	ICANCIPFHNK KCBLAFECKCH = 15;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/FHPEAIOOGCI.proto";
-import "genshin/packet/proto/OEFKBIFAPLF.proto";
-
-message BJLDHBEPNNI {
-	repeated FHPEAIOOGCI CBPCBPAHCEN = 9;
-	OEFKBIFAPLF JIFOCCKIFKB = 6;
-}

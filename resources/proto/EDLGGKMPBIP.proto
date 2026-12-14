@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HJIIIPEEIIM.proto";
-
-message EDLGGKMPBIP {
-	HJIIIPEEIIM OIAJDLJOIPD = 10;
-}

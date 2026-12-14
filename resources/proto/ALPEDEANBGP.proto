@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message ALPEDEANBGP {
-	int32 EJNINFFFKJP = 11;
-	uint32 OFHAPAOHPJB = 1;
-}

@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message MKKMACFGJBG {
-	uint32 item_id = 9;
-	uint32 JLGJBALEIOI = 2;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JNAJJANDBMO.proto";
-
-message DDAPMCMNFCD {
-	repeated JNAJJANDBMO GFGMLCFFLKH = 11;
-	uint32 MEEHJDOECOA = 10;
-}

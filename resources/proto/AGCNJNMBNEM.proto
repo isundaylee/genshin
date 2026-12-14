@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-message AGCNJNMBNEM {
-	string DPNADJBAHEM = 5;
-	bool JBBKFMAPHOE = 13;
-	uint32 AGIDBEEINDE = 10;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/FNLOEBIAJIE.proto";
-
-message HIIEPJMPGJO {
-	FNLOEBIAJIE FCIIBBAJIBK = 4;
-	uint32 JNLGDEFHNDG = 13;
-}

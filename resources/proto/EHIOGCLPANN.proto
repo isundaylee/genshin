@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/EJLNBCBFOGL.proto";
-
-message EHIOGCLPANN {
-	EJLNBCBFOGL EKDKEOBGNMM = 14;
-}

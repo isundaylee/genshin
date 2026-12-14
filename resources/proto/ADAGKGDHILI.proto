@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PFNOPCLDNIL.proto";
-
-message ADAGKGDHILI {
-	repeated PFNOPCLDNIL ONINEKGCKCG = 14;
-}

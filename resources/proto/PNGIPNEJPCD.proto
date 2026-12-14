@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BJJPIHMLNKL.proto";
-
-message PNGIPNEJPCD {
-	repeated BJJPIHMLNKL EOPINFBDGMG = 12;
-}

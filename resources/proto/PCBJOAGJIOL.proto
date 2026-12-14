@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/GDFFBGABIND.proto";
-
-message PCBJOAGJIOL {
-	repeated GDFFBGABIND NEHPGMLDKMF = 12;
-	uint32 ODCMKOFFKKL = 11;
-}

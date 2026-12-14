@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HDMDABCDAHK.proto";
-
-message BAEMDLKBCEF {
-	repeated uint32 MCICEHMKGMG = 11;
-	HDMDABCDAHK IMIOGMDOKCB = 3;
-	uint32 NEKECFNAHOM = 5;
-}

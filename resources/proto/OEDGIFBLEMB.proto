@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/GFEHNONHKKN.proto";
-
-message OEDGIFBLEMB {
-	GFEHNONHKKN DNKJOJHBJLD = 9;
-	int32 EJNINFFFKJP = 11;
-}

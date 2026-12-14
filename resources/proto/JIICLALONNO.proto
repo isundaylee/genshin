@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/DECPHDLMILB.proto";
-
-message JIICLALONNO {
-	repeated DECPHDLMILB ELEOLJDIADF = 3;
-	uint32 IGBDOEBPPHO = 10;
-}

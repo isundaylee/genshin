@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/ACEKDEBFIMC.proto";
-
-message BCGKJPAHNAM {
-	repeated ACEKDEBFIMC NFMBFOGNCNL = 4;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BHJBDLJAKMG.proto";
-
-message BBICGHBHCBA {
-	BHJBDLJAKMG avatar_type = 10;
-	uint32 avatar_id = 5;
-	uint32 costume_id = 14;
-}

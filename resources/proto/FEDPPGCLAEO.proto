@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/GPPNDKHNOBM.proto";
-
-message FEDPPGCLAEO {
-	repeated GPPNDKHNOBM CBKNKHFMCOK = 4;
-	int32 EJNINFFFKJP = 14;
-}

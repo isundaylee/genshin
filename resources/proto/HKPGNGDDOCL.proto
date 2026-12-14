@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KEKPBPFECOG.proto";
-
-message HKPGNGDDOCL {
-	KEKPBPFECOG discover = 2;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/FEEMCGMMDCI.proto";
-
-message BCACFKMKIGG {
-	FEEMCGMMDCI PFELDFFPKLP = 10;
-	int32 ECIFINMNLND = 3;
-	int32 EJNINFFFKJP = 9;
-}

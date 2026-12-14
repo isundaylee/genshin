@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KNJBLLAMEBD.proto";
-
-message ACBFFNNAKLG {
-	repeated KNJBLLAMEBD IFGHEBHJKMJ = 3;
-	repeated uint32 MEPJGPEJPDN = 12;
-	uint32 LCCCEMMMGKI = 6;
-}

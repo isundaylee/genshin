@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/DEBENKFIGJP.proto";
-
-message CDALBJCNNNN {
-	repeated DEBENKFIGJP FOOKDBCNGAL = 4;
-}

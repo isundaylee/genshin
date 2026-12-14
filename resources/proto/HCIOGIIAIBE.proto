@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message HCIOGIIAIBE {
-	uint32 IPDOBHBAHCN = 15;
-}

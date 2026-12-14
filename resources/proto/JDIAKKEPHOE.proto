@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message JDIAKKEPHOE {
-	uint32 MPNJAOCKMAH = 13;
-}

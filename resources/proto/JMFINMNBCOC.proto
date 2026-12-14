@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message JMFINMNBCOC {
-	uint32 BPAPPFHMKMK = 7;
-	uint32 CNAIFGICLDH = 6;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IJGINKJGDPD.proto";
-
-message AGBBNBILDNK {
-	IJGINKJGDPD CPMHMDJDEDB = 15;
-}

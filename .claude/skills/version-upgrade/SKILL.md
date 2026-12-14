@@ -69,6 +69,13 @@ Update the `.proto` files, then rebuild:
 bash tools/build_proto.sh   # uses grpc_tools.protoc for version matching
 ```
 
+Note: `resources/proto/` no longer holds a full game dump (~5,000 messages); it
+was trimmed to the ~26 messages this project actually deserializes.  There is
+deliberately no `legacy/` copy — anything pruned is recoverable from git
+history (e.g. `git log --all -- resources/proto/UnionCmdNotify.proto`).  To add
+a message, restore its `.proto` and every proto it imports from an old dump,
+then re-run `tools/build_proto.sh`.
+
 ### 4. Update opcodes
 
 Update `genshin/packet/opcodes.py` with the new cmd IDs identified in step 2.

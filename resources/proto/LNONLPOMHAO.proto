@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-message LNONLPOMHAO {
-	repeated uint64 MNCHCGGMLPA = 8;
-	uint32 BODIEJCLGMB = 13;
-	uint32 EAIPGEMKNPO = 2;
-}

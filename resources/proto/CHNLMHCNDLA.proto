@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message CHNLMHCNDLA {
-	map<uint32,uint32> CIAGBMAMDNJ = 14;
-	uint32 JNHDKJDBICL = 2;
-}

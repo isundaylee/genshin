@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LJAFOAOODOB.proto";
-
-message DIAHEANGMGN {
-	LJAFOAOODOB ACHEPMKCKLH = 1;
-	int32 EJNINFFFKJP = 5;
-}

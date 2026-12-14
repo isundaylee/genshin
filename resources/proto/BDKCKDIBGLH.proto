@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message BDKCKDIBGLH {
-	bool HLALMDGMPFM = 10;
-	uint64 guid = 2;
-}

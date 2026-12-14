@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/GFNBECNPKGE.proto";
-
-message CFKNCEICJNL {
-	GFNBECNPKGE DJEDAEIKLOM = 4;
-	int32 EJNINFFFKJP = 6;
-}

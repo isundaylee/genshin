@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CMOPDDPMIAO.proto";
-
-message FBDEKCPNBPF {
-	CMOPDDPMIAO MGLFBICADEC = 6;
-	uint32 JBBNJEHICAF = 5;
-	uint32 JIPEIMNPJLA = 13;
-}

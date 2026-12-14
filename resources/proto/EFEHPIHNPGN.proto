@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message EFEHPIHNPGN {
-	uint32 FGAFONOJIPA = 14;
-	uint32 DNBEFLJLAMB = 1;
-}

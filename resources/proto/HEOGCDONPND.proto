@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message HEOGCDONPND {
-	repeated uint32 IPIGAFHMPFH = 2;
-	int32 EJNINFFFKJP = 1;
-}

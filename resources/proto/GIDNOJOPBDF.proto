@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LCFLJAAIBIO.proto";
-
-message GIDNOJOPBDF {
-	LCFLJAAIBIO LBBKKKBBFFP = 2;
-}

@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message FPPALAMPLCG {
-	string KEJMCIAOIJN = 1;
-}

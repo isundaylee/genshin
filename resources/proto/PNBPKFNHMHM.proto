@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OAAOCKLKAGG.proto";
-import "genshin/packet/proto/KHDNOCHBACF.proto";
-
-message PNBPKFNHMHM {
-	repeated OAAOCKLKAGG OCBMAKJJCLH = 14;
-	repeated KHDNOCHBACF KFMLFNFGHPH = 9;
-}

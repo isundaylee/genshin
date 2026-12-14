@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NPJPIOOLOKO.proto";
-
-message AKENFNONKOF {
-	NPJPIOOLOKO DBDNMHCJFOC = 9;
-}

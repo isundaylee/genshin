@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MPOLDIBFEMM.proto";
-
-message IMAEIBPKBBL {
-	repeated MPOLDIBFEMM HLOHMMHKFFP = 15;
-}

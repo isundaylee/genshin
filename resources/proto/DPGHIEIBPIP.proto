@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/EFEGIIMAOMI.proto";
-import "genshin/packet/proto/DCDCNNPIFFK.proto";
-
-message DPGHIEIBPIP {
-	EFEGIIMAOMI KPCPNEHCMEJ = 9;
-	DCDCNNPIFFK FBFDAKLPEFB = 3;
-}

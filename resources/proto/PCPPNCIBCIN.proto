@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KCJMDCFPOBF.proto";
-import "genshin/packet/proto/BLGLPAIGIFD.proto";
-
-message PCPPNCIBCIN {
-	repeated KCJMDCFPOBF AHKLJDPLAEK = 13;
-	repeated BLGLPAIGIFD MBLJACOLEIF = 3;
-}

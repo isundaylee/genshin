@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/DNJMJFMEBML.proto";
-
-message IALDCEIALAG {
-	DNJMJFMEBML JMBHPBEMFFH = 6;
-	int32 EJNINFFFKJP = 15;
-}

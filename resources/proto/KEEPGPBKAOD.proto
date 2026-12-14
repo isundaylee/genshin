@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NLPNKEJGIBF.proto";
-
-message KEEPGPBKAOD {
-	NLPNKEJGIBF DBKHPFPMFAF = 9;
-	uint32 PCMILDFJBNP = 1;
-}

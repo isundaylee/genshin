@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CJEIMOKENAM.proto";
-
-message NGKGKPNCAIF {
-	repeated CJEIMOKENAM PJMIHEEDBDB = 5;
-}

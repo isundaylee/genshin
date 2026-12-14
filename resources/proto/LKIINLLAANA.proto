@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KABBEPLLGOJ.proto";
-
-message LKIINLLAANA {
-	KABBEPLLGOJ MEEEBNNMFIC = 7;
-	uint32 EOFHLOIMPMK = 2;
-}

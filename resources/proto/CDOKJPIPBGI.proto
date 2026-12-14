@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-enum CDOKJPIPBGI {
-	CDOKJPIPBGI_NONE = 0;
-	CDOKJPIPBGI_LAYOUT = 1;
-}

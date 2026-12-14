@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KDEHCGJAGFJ.proto";
-
-message HGPBONOJDOA {
-	KDEHCGJAGFJ FGFLJIAEMLJ = 4;
-	KDEHCGJAGFJ DHHLMPIEEEP = 10;
-	KDEHCGJAGFJ GJEBAJAJPII = 6;
-}

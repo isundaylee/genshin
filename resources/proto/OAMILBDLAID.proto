@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LKKFHDFBAHJ.proto";
-import "genshin/packet/proto/FIDFLFBFHHH.proto";
-
-message OAMILBDLAID {
-	repeated LKKFHDFBAHJ LILDONIELDM = 11;
-	repeated FIDFLFBFHHH ADMKPEPMOAH = 8;
-}

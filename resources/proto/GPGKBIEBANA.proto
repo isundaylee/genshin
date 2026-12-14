@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MKKMACFGJBG.proto";
-
-message GPGKBIEBANA {
-	repeated MKKMACFGJBG KIHKADFPGPP = 15;
-	uint32 NFICKLLNFGN = 8;
-	uint32 EHAEACFBOOL = 7;
-}

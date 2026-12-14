@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IPLIMLJDKLB.proto";
-
-message LIEOEELLEDN {
-	repeated IPLIMLJDKLB PNDPNMBDOKF = 15;
-}

@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message KIGNNNDBPBF {
-	uint32 anim_hash = 14;
-	uint32 AGIDBEEINDE = 9;
-}

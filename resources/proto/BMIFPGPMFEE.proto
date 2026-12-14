@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/COFDGBNBMFE.proto";
-
-message BMIFPGPMFEE {
-	repeated COFDGBNBMFE PNGLALIOCNN = 3;
-}

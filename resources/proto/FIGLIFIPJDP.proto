@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OFCLOOBNFGL.proto";
-
-message FIGLIFIPJDP {
-	repeated OFCLOOBNFGL IECBCFCICOJ = 14;
-}

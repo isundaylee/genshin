@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/DKIBLFIGLAP.proto";
-
-message ALNKHCIAIDK {
-	DKIBLFIGLAP JIOIGFOFFFF = 11;
-	uint32 AGIDBEEINDE = 15;
-}

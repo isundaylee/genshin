@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/EHGPILOEJJJ.proto";
-
-message KBCOGDNCIJJ {
-	bool AHBLFGAEMMF = 9;
-	EHGPILOEJJJ NPGFOLGPBAO = 7;
-}

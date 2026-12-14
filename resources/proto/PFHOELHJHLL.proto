@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CEGMHFPBAJJ.proto";
-
-message PFHOELHJHLL {
-	repeated uint32 GGKGGGHHLML = 6;
-	repeated CEGMHFPBAJJ DDBDIFLNHDG = 14;
-}

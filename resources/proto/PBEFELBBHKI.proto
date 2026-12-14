@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MGOBEIPGIJA.proto";
-
-message PBEFELBBHKI {
-	MGOBEIPGIJA HIBEKDDOFHB = 13;
-	uint32 FKMECPHJKMJ = 1;
-}

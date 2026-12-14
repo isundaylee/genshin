@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/DEJMIBOBPOE.proto";
-
-message EGOMACCDOBO {
-	repeated DEJMIBOBPOE KABODNMEGEK = 4;
-}

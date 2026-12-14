@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PCNOMCDHBIA.proto";
-
-message KEBOMLJPNGC {
-	PCNOMCDHBIA HKMNIJNMHBF = 9;
-	uint32 FFHPDCIBKOD = 8;
-}

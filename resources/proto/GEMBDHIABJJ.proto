@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LIGDIKNFKJC.proto";
-
-message GEMBDHIABJJ {
-	bool ICNJNJILAOD = 14;
-	uint32 CGPKOFNDHBG = 1;
-	LIGDIKNFKJC GJMPBCHFKLH = 3;
-}

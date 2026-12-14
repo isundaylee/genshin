@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MLCLBOEKHNE.proto";
-
-message PEKDDGFCGFD {
-	MLCLBOEKHNE EILNENALNFD = 12;
-	int32 EJNINFFFKJP = 13;
-}

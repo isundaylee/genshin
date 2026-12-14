@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MINGHCPOBNG.proto";
-
-message OIEPLEJOGJC {
-	MINGHCPOBNG NGANCEICGHC = 6;
-	bool OMENIAMEDCE = 3;
-}

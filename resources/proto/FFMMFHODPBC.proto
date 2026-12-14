@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IHKLGMIFGMN.proto";
-
-message FFMMFHODPBC {
-	repeated uint32 CHPONMFHCFE = 12;
-	map<uint32,IHKLGMIFGMN> MODJGAJFAJL = 4;
-}

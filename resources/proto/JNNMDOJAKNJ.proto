@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/GCAAPKLDDNE.proto";
-
-message JNNMDOJAKNJ {
-	map<uint32,GCAAPKLDDNE> HHPLJCPFNKF = 5;
-	uint32 FFHPDCIBKOD = 12;
-}

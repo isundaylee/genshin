@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/GFIGAPGGLPI.proto";
-
-message KNNFIMGEIEH {
-	repeated GFIGAPGGLPI HCLIEMDGGGC = 8;
-	bool MPFLDFDOGAI = 7;
-	uint32 EPPPBOLKBAC = 2;
-}

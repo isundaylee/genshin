@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/ACCDELDOKHA.proto";
-
-message LMLBFOELDFF {
-	repeated ACCDELDOKHA OENAHHEEFLG = 12;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PNGJBPPMGHC.proto";
-
-message MJOGIGOMGJO {
-	repeated PNGJBPPMGHC BAGJBBKNADL = 11;
-}

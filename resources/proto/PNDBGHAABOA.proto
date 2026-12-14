@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LFOBKBCNFIC.proto";
-
-message PNDBGHAABOA {
-	LFOBKBCNFIC MCDOGIALDKP = 10;
-	int32 EJNINFFFKJP = 12;
-}

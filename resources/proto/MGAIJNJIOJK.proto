@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PIDEGNLBONB.proto";
-
-message MGAIJNJIOJK {
-	uint32 MBBKAENBCKD = 12;
-	PIDEGNLBONB CDBFPFOJBIJ = 7;
-}

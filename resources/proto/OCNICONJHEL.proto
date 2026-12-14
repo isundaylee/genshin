@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HFFFCNEFIKM.proto";
-
-message OCNICONJHEL {
-	HFFFCNEFIKM NMMGKOPADFD = 11;
-	uint32 GHLBJAHJEHF = 12;
-}

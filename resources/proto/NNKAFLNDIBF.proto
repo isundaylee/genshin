@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JCJCMAIBCAO.proto";
-
-message NNKAFLNDIBF {
-	repeated JCJCMAIBCAO LAGEEOHCMNG = 13;
-	repeated uint32 LBOJANOKNPA = 5;
-	map<uint32,uint32> PPJMHPBHOKF = 12;
-}

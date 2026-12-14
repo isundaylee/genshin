@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message DALEKDKMMBF {
-	uint32 guid = 11;
-	uint32 MFFLENPNMPE = 13;
-}

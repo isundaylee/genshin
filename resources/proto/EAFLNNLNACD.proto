@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CAPGOAIBEKK.proto";
-
-message EAFLNNLNACD {
-	CAPGOAIBEKK OMJBFBPBOLH = 4;
-	int32 EJNINFFFKJP = 13;
-}

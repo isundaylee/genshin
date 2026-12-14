@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KDEHCGJAGFJ.proto";
-
-message EIKAMCKBFDF {
-	KDEHCGJAGFJ GJEBAJAJPII = 1;
-	KDEHCGJAGFJ FGFLJIAEMLJ = 2;
-	uint32 NCCPPHNNPBF = 8;
-}

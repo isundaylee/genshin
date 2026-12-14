@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IHKLGMIFGMN.proto";
-
-message POFKPPEILFC {
-	repeated uint32 DMBODNCJOKF = 11;
-	map<uint32,IHKLGMIFGMN> MODJGAJFAJL = 6;
-	uint32 FBABMDIBFKD = 10;
-}

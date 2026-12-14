@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/EOABCGEOJHI.proto";
-
-message DGBKPBINNJE {
-	repeated EOABCGEOJHI BAGJBBKNADL = 1;
-	uint32 EAIPGEMKNPO = 6;
-	bool GLKNGDDNOCN = 10;
-}

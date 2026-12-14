@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KNMPNCPBMMP.proto";
-
-message COEBEADNAIO {
-	KNMPNCPBMMP PBDCLALKDAB = 12;
-	uint32 HIJIIOLCKKI = 3;
-	uint32 KBNHDNPJJBH = 10;
-}

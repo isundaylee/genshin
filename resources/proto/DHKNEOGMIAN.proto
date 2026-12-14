@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/EFEGIIMAOMI.proto";
-
-message DHKNEOGMIAN {
-	repeated EFEGIIMAOMI ABAFPJNHIGL = 15;
-}

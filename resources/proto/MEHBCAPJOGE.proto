@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JCJCMAIBCAO.proto";
-
-message MEHBCAPJOGE {
-	JCJCMAIBCAO IIKBLHJBCIO = 14;
-}

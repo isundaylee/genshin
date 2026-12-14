@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message HCEGMEDKAIC {
-	uint32 FINAHGLFHAG = 5;
-	uint32 LPGIHLIAIPL = 14;
-}

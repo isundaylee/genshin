@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message HPEHONGKHDC {
-	int32 EJNINFFFKJP = 3;
-}

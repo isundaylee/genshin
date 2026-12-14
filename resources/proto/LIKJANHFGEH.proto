@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BMAKGNMONKA.proto";
-
-message LIKJANHFGEH {
-	repeated BMAKGNMONKA BAGJBBKNADL = 6;
-	uint32 HGGEHLMHKMP = 3;
-}

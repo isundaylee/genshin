@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-enum IACMANPJHJI {
-	IACMANPJHJI_INTER_OP_FINISH = 0;
-	IACMANPJHJI_INTER_OP_START = 1;
-}

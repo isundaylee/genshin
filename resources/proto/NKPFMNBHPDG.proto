@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BKEODGBCBKI.proto";
-
-message NKPFMNBHPDG {
-	uint32 BCJFNGONABB = 4;
-	BKEODGBCBKI CDBFPFOJBIJ = 11;
-	uint32 AEHJBEELKOO = 9;
-}

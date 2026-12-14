@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CKLEEGMPDGN.proto";
-
-message LLJNOEPBMBI {
-	CKLEEGMPDGN AGMHMDHEFKD = 13;
-	bool JFJNDAKFJEK = 3;
-}

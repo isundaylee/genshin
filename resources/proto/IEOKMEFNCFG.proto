@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message IEOKMEFNCFG {
-	uint32 MIOLBJEPFGP = 3;
-	uint32 avatar_id = 10;
-}

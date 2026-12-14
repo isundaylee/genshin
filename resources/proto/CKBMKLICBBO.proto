@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CFKOFLPOMOK.proto";
-
-message CKBMKLICBBO {
-	repeated CFKOFLPOMOK OCFELHFNHKA = 10;
-	uint32 LLADMBNFOAM = 13;
-}

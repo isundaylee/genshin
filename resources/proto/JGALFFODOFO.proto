@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LDFJJJDEFOA.proto";
-
-message JGALFFODOFO {
-	LDFJJJDEFOA HGLBJJILKJE = 7;
-	uint32 AGIDBEEINDE = 15;
-}

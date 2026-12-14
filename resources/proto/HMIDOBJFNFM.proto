@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OLHEKLKENDN.proto";
-import "genshin/packet/proto/HFHJKHOPLMN.proto";
-
-message HMIDOBJFNFM {
-	OLHEKLKENDN FGAEINCCKDK = 11;
-	repeated HFHJKHOPLMN JAHPPELNEDF = 8;
-}

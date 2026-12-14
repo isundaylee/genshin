@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HCJGIFNJPPJ.proto";
-
-message MJHOEJJJILB {
-	HCJGIFNJPPJ IBEAKHHNOHB = 13;
-	uint32 CJOKFLDEFMB = 12;
-}

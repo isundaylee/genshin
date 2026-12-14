@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PIDFNDLHKPG.proto";
-
-message CMMDIEGNGML {
-	uint32 MPNJAOCKMAH = 13;
-	PIDFNDLHKPG CDBFPFOJBIJ = 8;
-}

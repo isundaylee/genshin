@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MKGJGOIAOAP.proto";
-
-message CLKHPFDIENM {
-	repeated MKGJGOIAOAP PPOCFIEHJAA = 1;
-	int32 EJNINFFFKJP = 7;
-}

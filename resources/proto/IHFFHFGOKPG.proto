@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/GKFGINKLNCH.proto";
-
-message IHFFHFGOKPG {
-	repeated GKFGINKLNCH INDFGANKPPO = 7;
-	uint32 AGIDBEEINDE = 10;
-}

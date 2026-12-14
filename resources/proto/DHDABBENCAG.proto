@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message DHDABBENCAG {
-	uint32 EAIPGEMKNPO = 11;
-	int32 EJNINFFFKJP = 1;
-}

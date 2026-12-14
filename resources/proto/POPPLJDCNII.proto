@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message POPPLJDCNII {
-	repeated uint32 DPAAPOOBACF = 9;
-	int32 EJNINFFFKJP = 6;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HEKGHBFOMII.proto";
-
-message NABKHCKEFGH {
-	HEKGHBFOMII PHCIDGFOBBA = 9;
-	uint32 OOIPGFEDJMN = 8;
-}

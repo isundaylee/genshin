@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/FMBEGBMCCBC.proto";
-
-message OAODPGJOMPF {
-	FMBEGBMCCBC type = 7;
-	uint32 MDMMNLEEMDF = 9;
-}

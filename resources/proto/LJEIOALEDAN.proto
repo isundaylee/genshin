@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CACGLIBJIIE.proto";
-import "genshin/packet/proto/KPFOBLALBLC.proto";
-
-message LJEIOALEDAN {
-	repeated CACGLIBJIIE LPAGGIOGCJK = 10;
-	KPFOBLALBLC DAAKPCOABEP = 11;
-}

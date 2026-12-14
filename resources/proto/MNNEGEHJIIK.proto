@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KDEHCGJAGFJ.proto";
-
-message MNNEGEHJIIK {
-	KDEHCGJAGFJ NOJADLKMMPM = 1;
-	uint32 AGIDBEEINDE = 7;
-}

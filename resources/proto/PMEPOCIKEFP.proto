@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IGIDJDAMMBO.proto";
-
-message PMEPOCIKEFP {
-	repeated IGIDJDAMMBO AJIOIBOIMFP = 1;
-	uint32 IGBDOEBPPHO = 7;
-}

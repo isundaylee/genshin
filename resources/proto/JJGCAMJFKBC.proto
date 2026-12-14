@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NHFLIDHFAEL.proto";
-
-message JJGCAMJFKBC {
-	repeated NHFLIDHFAEL EFCDELGMMKG = 7;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MIFDFAIHDDA.proto";
-
-message EANHLDDIDGA {
-	repeated MIFDFAIHDDA MBDHJJOHCKO = 1;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/GPHNOOMOJPD.proto";
-
-message ODNKOPJAOMD {
-	repeated GPHNOOMOJPD NAEEDLOCMLJ = 13;
-}

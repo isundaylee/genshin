@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NBPLEOLOLNC.proto";
-
-message OBIFOFDLANM {
-	NBPLEOLOLNC NJHHGIKDKCA = 13;
-	bool MLDENODKBCG = 15;
-}

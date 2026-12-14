@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/GBJBJKBNEKE.proto";
-
-message HKBGEPAMHFB {
-	GBJBJKBNEKE CIKNCJIGHED = 3;
-	uint32 FBNLOHMDNHD = 6;
-}

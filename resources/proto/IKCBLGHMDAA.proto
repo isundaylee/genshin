@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BPHPDCCAEGC.proto";
-
-message IKCBLGHMDAA {
-	map<uint32,BPHPDCCAEGC> NMOOCJNBEOH = 14;
-	uint32 GODOGIJJJIA = 3;
-}

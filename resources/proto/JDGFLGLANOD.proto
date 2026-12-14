@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message JDGFLGLANOD {
-	repeated uint32 MJAONINHIIB = 9;
-	int32 EJNINFFFKJP = 14;
-}

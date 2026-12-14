@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KDPFBLECNIK.proto";
-
-message AMDFJBLEIFE {
-	KDPFBLECNIK NHNAAIAIIIN = 3;
-	int32 EJNINFFFKJP = 9;
-}

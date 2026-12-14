@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/ONDPNDJGPHO.proto";
-
-message OAMHDLMDFKP {
-	repeated ONDPNDJGPHO KIKEOBNGPPO = 3;
-	uint32 OGFEICDECAO = 14;
-}

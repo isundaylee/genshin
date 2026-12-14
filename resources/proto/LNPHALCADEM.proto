@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PKGOCLIMOIG.proto";
-
-message LNPHALCADEM {
-	repeated PKGOCLIMOIG MAOIJFFGIDE = 6;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KNJLMGFKIMB.proto";
-
-message KJJFLMFFICN {
-	KNJLMGFKIMB detail_ability_info = 9;
-}

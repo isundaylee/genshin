@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JICKPPDLOHC.proto";
-
-message KBBAJAALEEJ {
-	repeated JICKPPDLOHC MGDPFNIIFEA = 4;
-	uint32 FDPPPBPOEMP = 3;
-}

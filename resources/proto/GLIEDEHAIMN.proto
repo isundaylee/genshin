@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CKBMKLICBBO.proto";
-
-message GLIEDEHAIMN {
-	repeated CKBMKLICBBO IFLIBBIFJCC = 3;
-}

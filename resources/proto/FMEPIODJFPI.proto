@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KEINCDAMKEM.proto";
-
-message FMEPIODJFPI {
-	KEINCDAMKEM OBNAOPIEHPG = 5;
-}

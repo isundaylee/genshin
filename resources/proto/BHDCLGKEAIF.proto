@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message BHDCLGKEAIF {
-	uint32 item_id = 8;
-	uint32 PDHNIDHGFCJ = 7;
-}

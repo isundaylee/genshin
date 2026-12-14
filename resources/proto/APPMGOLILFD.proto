@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KLMHEGDBLPJ.proto";
-
-message APPMGOLILFD {
-	uint32 IPOBNGIHICN = 12;
-	KLMHEGDBLPJ LPLCOPEMGOF = 8;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/DEIGILFODBD.proto";
-
-message PCFAFNDHBEH {
-	DEIGILFODBD HGDGJJFBFND = 3;
-	uint32 AGIDBEEINDE = 8;
-	int32 EJNINFFFKJP = 7;
-}

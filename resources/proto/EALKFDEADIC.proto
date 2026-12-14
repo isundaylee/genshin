@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message EALKFDEADIC {
-	bool PGPKMOKBFAM = 4;
-	uint32 avatar_id = 13;
-}

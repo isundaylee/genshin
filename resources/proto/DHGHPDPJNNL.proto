@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message DHGHPDPJNNL {
-	uint32 level = 7;
-}

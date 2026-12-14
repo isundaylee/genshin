@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/EDAPKOEFNDA.proto";
-
-message MDOIJDEFFHJ {
-	repeated uint64 equip_guid_list = 9;
-	uint64 MEJLFKPFPGK = 15;
-	EDAPKOEFNDA FNBMMFBMKDO = 7;
-}

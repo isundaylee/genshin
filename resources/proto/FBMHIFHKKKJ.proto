@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HBPJOOKKEJM.proto";
-
-message FBMHIFHKKKJ {
-	repeated HBPJOOKKEJM MNMBINFIPHB = 13;
-	uint32 JDGLALAAHIG = 12;
-}

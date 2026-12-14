@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/FGNHPFIDPCB.proto";
-
-message BHNJIKABAOK {
-	FGNHPFIDPCB DDKFGHONPDC = 1;
-	float GFKDGCMMNKI = 3;
-}

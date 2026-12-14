@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message BOOKDDJMADC {
-	int32 EJNINFFFKJP = 5;
-	uint64 MEJLFKPFPGK = 10;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/APGLCKHIGHA.proto";
-
-message BFOBOKOAFLF {
-	APGLCKHIGHA ILMADKLJKJK = 6;
-	int32 EJNINFFFKJP = 15;
-	uint32 KNGBDMDCNHK = 9;
-}

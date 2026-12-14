@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PNHDMGCFEPK.proto";
-
-message HGMBBCIPMGG {
-	PNHDMGCFEPK NGANCEICGHC = 4;
-	uint32 FFHPDCIBKOD = 7;
-}

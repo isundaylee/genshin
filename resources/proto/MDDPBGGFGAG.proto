@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/ELLDEPILOFC.proto";
-
-message MDDPBGGFGAG {
-	ELLDEPILOFC MBOGPBBOIEH = 2;
-	uint32 HHOGHBECPNP = 5;
-}

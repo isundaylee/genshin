@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OMAKEENDNNC.proto";
-
-message INMJLBFJHFB {
-	repeated OMAKEENDNNC DIAODCECNOE = 1;
-	bool NIHFNLLBLFG = 8;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JNGMOJCFFNM.proto";
-
-message AGAGOEBMFCA {
-	repeated JNGMOJCFFNM GEIAGFPMLOF = 6;
-	bool NLPNMNNIFPI = 11;
-}

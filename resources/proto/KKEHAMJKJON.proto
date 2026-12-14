@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LIOFFOGFCGC.proto";
-
-message KKEHAMJKJON {
-	LIOFFOGFCGC KEHKBEPDNBD = 8;
-	bool LDCFADNKNGE = 13;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IPNPJFNCFJE.proto";
-
-message KMLAIHINCLK {
-	repeated IPNPJFNCFJE PNDPNMBDOKF = 2;
-}

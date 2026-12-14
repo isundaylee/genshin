@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CDOKJPIPBGI.proto";
-
-message KKHBLIPJOBE {
-	uint64 MCPPEKNBHFK = 7;
-	uint32 MHJHGIMLHLN = 3;
-	CDOKJPIPBGI KKKDPOOIBJL = 8;
-}

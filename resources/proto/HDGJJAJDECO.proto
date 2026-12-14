@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CPAJAFHANAK.proto";
-
-message HDGJJAJDECO {
-	CPAJAFHANAK NGANCEICGHC = 15;
-	bool OMENIAMEDCE = 13;
-}

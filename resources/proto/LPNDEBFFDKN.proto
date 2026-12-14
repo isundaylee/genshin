@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BPNPAPAAHGN.proto";
-
-message LPNDEBFFDKN {
-	repeated BPNPAPAAHGN EOAGPBCCFMM = 6;
-	int32 EJNINFFFKJP = 4;
-	uint32 KLMDAPCLGAP = 12;
-}

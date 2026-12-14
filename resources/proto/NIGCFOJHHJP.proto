@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LDKJNPENPHG.proto";
-
-message NIGCFOJHHJP {
-	string IMIOGMDOKCB = 14;
-	LDKJNPENPHG OJONOPOENFL = 6;
-	uint32 AGIDBEEINDE = 9;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HPIIMHEOGNI.proto";
-
-message GGGEJBBGMML {
-	HPIIMHEOGNI IMIOGMDOKCB = 2;
-}

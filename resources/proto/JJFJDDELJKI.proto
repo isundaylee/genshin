@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BNIJMEIKNIJ.proto";
-
-message JJFJDDELJKI {
-	repeated BNIJMEIKNIJ item_list = 6;
-}

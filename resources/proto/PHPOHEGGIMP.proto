@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message PHPOHEGGIMP {
-	uint32 JDGLALAAHIG = 15;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JICKPPDLOHC.proto";
-
-message COANHIFNGHK {
-	repeated JICKPPDLOHC OMDENBGJFLH = 2;
-	repeated JICKPPDLOHC GIPFIALAEOG = 1;
-}

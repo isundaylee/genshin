@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JICKPPDLOHC.proto";
-
-message CNLOJCNBKCK {
-	repeated JICKPPDLOHC item_list = 12;
-	repeated uint32 FENOJPLGMGE = 3;
-	int32 EJNINFFFKJP = 1;
-}

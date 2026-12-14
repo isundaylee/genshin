@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KDMIDLBHJJD.proto";
-import "genshin/packet/proto/MBIMHNFDGHN.proto";
-
-message HEEGIFFELJN {
-	KDMIDLBHJJD NAJJACOPAGI = 4;
-	MBIMHNFDGHN BELACGKAHLM = 5;
-}

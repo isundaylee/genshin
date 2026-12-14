@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IGEEMLENJPH.proto";
-
-message MINMBINGDIH {
-	repeated IGEEMLENJPH BAGJBBKNADL = 12;
-}

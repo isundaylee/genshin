@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KPFOBLALBLC.proto";
-
-message BGJNGHHGCFP {
-	uint64 IHGJLFCGFIN = 2;
-	bool EDNNNDDPAIJ = 1;
-	KPFOBLALBLC DAAKPCOABEP = 11;
-}

@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message BAFFLHKAPLA {
-	uint32 PJABEFAJBGB = 13;
-}

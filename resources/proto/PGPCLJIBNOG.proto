@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KBDMHDNKJLG.proto";
-
-message PGPCLJIBNOG {
-	KBDMHDNKJLG JPDDHBFMPCC = 6;
-}

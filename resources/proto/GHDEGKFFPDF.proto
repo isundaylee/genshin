@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message GHDEGKFFPDF {
-	uint32 GAINCCNCANO = 9;
-}

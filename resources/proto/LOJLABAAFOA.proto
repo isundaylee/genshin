@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JCMLPBAEMDC.proto";
-
-message LOJLABAAFOA {
-	repeated JCMLPBAEMDC CNAJAFLIBED = 14;
-	uint32 EAIPGEMKNPO = 5;
-	bool GLKNGDDNOCN = 6;
-}

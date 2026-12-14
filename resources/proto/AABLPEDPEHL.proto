@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IBFDCGEOEIE.proto";
-
-message AABLPEDPEHL {
-	IBFDCGEOEIE CPMHMDJDEDB = 10;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KDEHCGJAGFJ.proto";
-
-message MKIDCPONEHL {
-	KDEHCGJAGFJ OAEJFLOEAOG = 15;
-	KDEHCGJAGFJ OIPCDLONDGP = 3;
-	uint32 AGIDBEEINDE = 9;
-}

@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message HHDEBOPJJLN {
-	map<uint32,uint32> FANBCGHPLHD = 4;
-}

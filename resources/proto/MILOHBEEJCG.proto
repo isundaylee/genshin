@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/FGIBLIMHHIK.proto";
-
-message MILOHBEEJCG {
-	FGIBLIMHHIK KGCONLDGJPG = 10;
-	uint32 AGIDBEEINDE = 12;
-}

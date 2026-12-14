@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KPNCKGFNNIM.proto";
-
-message PCGHEDHDABJ {
-	repeated KPNCKGFNNIM MBGIONPOCAD = 3;
-}

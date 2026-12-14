@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LPDKCJCMBFN.proto";
-
-message ICLCEFKFEAG {
-	LPDKCJCMBFN NLFAHOPJIPF = 2;
-	uint32 FHCNHPKKONG = 7;
-}

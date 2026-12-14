@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message JEMFEDPBMGG {
-	bool is_locked = 11;
-	int32 EJNINFFFKJP = 10;
-}

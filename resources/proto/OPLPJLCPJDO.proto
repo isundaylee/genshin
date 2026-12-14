@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IDAEALGLHHH.proto";
-
-message OPLPJLCPJDO {
-	repeated IDAEALGLHHH GEIAGFPMLOF = 2;
-	bool GLKNGDDNOCN = 1;
-}

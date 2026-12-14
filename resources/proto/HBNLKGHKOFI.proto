@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message HBNLKGHKOFI {
-	uint32 KLMDAPCLGAP = 5;
-	uint64 guid = 2;
-}

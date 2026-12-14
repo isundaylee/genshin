@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HFFFCNEFIKM.proto";
-
-message CCIKDAKEGND {
-	HFFFCNEFIKM NPFFLKNKFND = 4;
-	uint32 GHLBJAHJEHF = 10;
-	uint32 JMJJOBGJJDH = 5;
-}

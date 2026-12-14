@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message IDFINFMMAED {
-	uint32 CJOKFLDEFMB = 8;
-	uint32 HLKDDNGCKJN = 13;
-}

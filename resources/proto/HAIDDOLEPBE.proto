@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message HAIDDOLEPBE {
-	bool is_focus = 10;
-	uint64 MEJLFKPFPGK = 12;
-}

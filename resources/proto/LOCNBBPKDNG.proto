@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KDEHCGJAGFJ.proto";
-
-message LOCNBBPKDNG {
-	KDEHCGJAGFJ FGFLJIAEMLJ = 4;
-	bool PNKLLAOJDMK = 5;
-}

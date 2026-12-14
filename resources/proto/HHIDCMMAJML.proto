@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OKAEHFFLKAD.proto";
-
-message HHIDCMMAJML {
-	OKAEHFFLKAD PGJJCNGHLON = 4;
-	uint32 DAJHKHFLNDJ = 14;
-	bool DKEEIGMGILF = 9;
-}

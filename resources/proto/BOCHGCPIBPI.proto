@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-message BOCHGCPIBPI {
-	map<uint32,uint32> IJLFKCCOONM = 1;
-	uint32 DNBEFLJLAMB = 12;
-	int32 EJNINFFFKJP = 14;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/DGDFIBCMHGJ.proto";
-
-message ODLFNCADHIG {
-	repeated DGDFIBCMHGJ HEIBOBLDEIP = 2;
-	int32 EJNINFFFKJP = 4;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MFPIODOEALK.proto";
-
-message CFODPHJEIAA {
-	repeated MFPIODOEALK AJCPNHFKAOO = 15;
-}

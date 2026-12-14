@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HOPFEEIPGJP.proto";
-
-message DAIIGOPBCDD {
-	HOPFEEIPGJP AKGOOIIBCOM = 12;
-}

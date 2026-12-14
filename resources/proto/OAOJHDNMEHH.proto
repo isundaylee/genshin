@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OBBKCBAKKGH.proto";
-
-message OAOJHDNMEHH {
-	OBBKCBAKKGH type = 11;
-	int32 MDMMNLEEMDF = 5;
-}

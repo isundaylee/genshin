@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-message BGEGONKIPIL {
-	uint32 MPNJAOCKMAH = 9;
-	bool BDCBLNLCAGE = 13;
-	bool GLKNGDDNOCN = 14;
-	uint32 KAPBODHPECC = 2;
-}

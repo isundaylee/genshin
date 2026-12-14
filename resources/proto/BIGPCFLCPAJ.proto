@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NBDHFHKMLFD.proto";
-
-message BIGPCFLCPAJ {
-	NBDHFHKMLFD ABEHJOOAEOM = 11;
-	uint32 JJDJDFCEFCK = 7;
-}

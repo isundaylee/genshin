@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-message IPFBOIKANCM {
-	string JGOJGOMDIGO = 9;
-	uint32 CCKJPDCHOBJ = 12;
-	uint32 IGBDOEBPPHO = 5;
-}

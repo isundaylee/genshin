@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message FGJJLINAAMG {
-	map<uint32,uint32> KJOGIDLLODK = 6;
-	int32 EJNINFFFKJP = 7;
-}

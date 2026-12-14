@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/ELENLLNEHNE.proto";
-
-message IHIAJBAAEAE {
-	uint32 BLJGCONGPKK = 15;
-	uint32 HMDBGGKHHJL = 10;
-	ELENLLNEHNE AMGMMKEDDMK = 6;
-}

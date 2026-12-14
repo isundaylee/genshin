@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message JHJBOHODCFA {
-	uint32 avatar_id = 4;
-}

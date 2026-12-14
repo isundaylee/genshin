@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/GGJNMDCOEHI.proto";
-
-message HBGIEGLEOGO {
-	GGJNMDCOEHI FGAEINCCKDK = 15;
-}

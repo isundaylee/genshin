@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HDNFCEMGFOJ.proto";
-
-message PHMEAIPHIPC {
-	map<uint32,HDNFCEMGFOJ> GLJHMDNLJEH = 4;
-}

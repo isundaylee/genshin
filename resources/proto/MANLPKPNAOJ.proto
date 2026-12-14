@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LOAACAFCPIF.proto";
-
-message MANLPKPNAOJ {
-	LOAACAFCPIF IGDCOEIOOCG = 6;
-	uint32 AGIDBEEINDE = 12;
-	uint32 KBNHDNPJJBH = 3;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/DCIHCIPIODA.proto";
-import "genshin/packet/proto/LMJBPCIGOBK.proto";
-
-message NKKHONKPPLE {
-	DCIHCIPIODA NCMGBIGFFLG = 2;
-	LMJBPCIGOBK BNGPKPJNMCG = 1;
-}

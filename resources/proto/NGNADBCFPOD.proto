@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message NGNADBCFPOD {
-	int32 EJNINFFFKJP = 14;
-	uint32 OEENIKOABOD = 3;
-}

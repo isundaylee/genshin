@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CAIMBAMKDAL.proto";
-
-message CBEANJOBNAL {
-	repeated CAIMBAMKDAL AOOEDBJIBIL = 11;
-	uint32 GFPDHHIHBPN = 9;
-}

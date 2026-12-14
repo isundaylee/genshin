@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JICKPPDLOHC.proto";
-
-message LGNOEBMGBOB {
-	repeated JICKPPDLOHC PEFEDCHCADH = 8;
-	uint32 JOBHFGHALGD = 13;
-}

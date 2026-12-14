@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message NHFLIDHFAEL {
-	uint64 avatar_id = 9;
-	bool GDFOEBGCLHC = 11;
-}

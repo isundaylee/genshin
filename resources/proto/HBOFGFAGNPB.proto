@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CGACLDGEJJA.proto";
-
-message HBOFGFAGNPB {
-	CGACLDGEJJA GNEOLEOJLFE = 9;
-	uint32 AGIDBEEINDE = 12;
-}

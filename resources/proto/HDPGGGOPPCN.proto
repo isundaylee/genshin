@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CKLEEGMPDGN.proto";
-
-message HDPGGGOPPCN {
-	CKLEEGMPDGN AGMHMDHEFKD = 9;
-}

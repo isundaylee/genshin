@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OKFHJLFOJEP.proto";
-
-message HMLJDKJMJJN {
-	OKFHJLFOJEP PEMOIGKJAGH = 14;
-	bool GOOLNHOALGD = 15;
-	int32 EJNINFFFKJP = 6;
-}

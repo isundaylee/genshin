@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/AMBNEDAKHFP.proto";
-
-message CFKOFLPOMOK {
-	AMBNEDAKHFP FGAEINCCKDK = 9;
-	uint32 ODCMKOFFKKL = 15;
-}

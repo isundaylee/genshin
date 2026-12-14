@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NHFLIDHFAEL.proto";
-
-message KMEOHALOBEP {
-	repeated NHFLIDHFAEL EFCDELGMMKG = 9;
-	uint32 BODIEJCLGMB = 11;
-	uint32 EAIPGEMKNPO = 1;
-}

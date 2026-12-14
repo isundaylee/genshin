@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IHKLGMIFGMN.proto";
-
-message ADBLDCHBAPI {
-	map<uint32,IHKLGMIFGMN> MODJGAJFAJL = 14;
-	uint32 FBABMDIBFKD = 1;
-	int32 EJNINFFFKJP = 7;
-}

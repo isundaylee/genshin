@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/AvatarSkillInfo.proto";
-
-message FODPOAGBGKH {
-	map<uint32,AvatarSkillInfo> skill_map = 3;
-	uint64 guid = 8;
-}

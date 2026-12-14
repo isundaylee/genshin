@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message JEDBCABENMN {
-	bool GHAJNBEHEEJ = 11;
-	uint32 CNAIFGICLDH = 4;
-}

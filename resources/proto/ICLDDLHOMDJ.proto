@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BJIKPODAMDA.proto";
-
-message ICLDDLHOMDJ {
-	BJIKPODAMDA CABGIFFBCNC = 4;
-}

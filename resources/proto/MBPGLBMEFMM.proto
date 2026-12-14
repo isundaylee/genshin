@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LKDPHEFMBFM.proto";
-
-message MBPGLBMEFMM {
-	repeated LKDPHEFMBFM ILJHOELIJPF = 11;
-	uint32 EOJICCEHGAL = 14;
-}

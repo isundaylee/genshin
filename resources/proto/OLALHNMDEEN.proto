@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JKPCBHIPPNC.proto";
-
-message OLALHNMDEEN {
-	repeated JKPCBHIPPNC CCIKNJDKNDI = 12;
-}

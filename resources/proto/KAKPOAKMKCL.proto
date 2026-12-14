@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OMBEIFNNEDF.proto";
-
-message KAKPOAKMKCL {
-	repeated OMBEIFNNEDF JGKHHFLNFEM = 6;
-}

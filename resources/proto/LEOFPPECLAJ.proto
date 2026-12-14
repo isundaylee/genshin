@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MANLPKPNAOJ.proto";
-
-message LEOFPPECLAJ {
-	repeated MANLPKPNAOJ JDMJCNBIAOH = 3;
-}

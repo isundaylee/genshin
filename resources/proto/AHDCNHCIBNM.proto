@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-message AHDCNHCIBNM {
-	int32 MGGNBHNMEDB = 2;
-	int32 DAKLCDHEFNK = 1;
-	int32 BFNBLPDNCIK = 3;
-}

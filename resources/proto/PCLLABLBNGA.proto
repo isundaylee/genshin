@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HDNFFPFFNDN.proto";
-
-message PCLLABLBNGA {
-	HDNFFPFFNDN NMLMHPPDLIB = 2;
-	int32 BDNKLFDGOHK = 1;
-}

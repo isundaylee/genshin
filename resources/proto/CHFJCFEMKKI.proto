@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/GOKKDDGJOMB.proto";
-
-message CHFJCFEMKKI {
-	repeated GOKKDDGJOMB IEICCKJIGHH = 9;
-	uint32 CPDDBBOKDCA = 8;
-	uint32 ICJCDIPKANI = 2;
-}

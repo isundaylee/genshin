@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PBDBFHJJLPB.proto";
-
-message EELBAPILELM {
-	PBDBFHJJLPB GNLFFPCLCNM = 1;
-	uint32 FBNLOHMDNHD = 8;
-}

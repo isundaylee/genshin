@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PPDGBNHKLJJ.proto";
-
-message JEOLIANFOPB {
-	PPDGBNHKLJJ NFFHJLHEMMB = 5;
-	uint32 FINAHGLFHAG = 6;
-}

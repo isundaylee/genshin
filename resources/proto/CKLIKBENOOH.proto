@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KDEHCGJAGFJ.proto";
-
-message CKLIKBENOOH {
-	repeated uint32 DOALEGICGKL = 4;
-	KDEHCGJAGFJ GJEBAJAJPII = 3;
-	uint32 NCCPPHNNPBF = 5;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CMGOOOMLAIA.proto";
-
-message BPIIMJOHGEE {
-	uint32 OOIPGFEDJMN = 1;
-	uint32 DAJHKHFLNDJ = 11;
-	CMGOOOMLAIA IMIOGMDOKCB = 3;
-}

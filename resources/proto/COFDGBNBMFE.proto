@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KDEHCGJAGFJ.proto";
-
-message COFDGBNBMFE {
-	KDEHCGJAGFJ GLEHMLBODEI = 15;
-	uint32 ECOKACKBLEO = 2;
-}

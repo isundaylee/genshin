@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OBDLODPCEJI.proto";
-
-message GAIOBFEADPD {
-	OBDLODPCEJI avatar_type = 7;
-	uint32 ECHJDBKMIGG = 10;
-	uint32 costume_id = 9;
-}

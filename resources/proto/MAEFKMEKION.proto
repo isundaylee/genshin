@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message MAEFKMEKION {
-	uint32 MPNJAOCKMAH = 7;
-}

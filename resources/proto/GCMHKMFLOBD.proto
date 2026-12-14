@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LKIAMJCJLAK.proto";
-import "genshin/packet/proto/DGLNFLCMPKN.proto";
-
-message GCMHKMFLOBD {
-	repeated LKIAMJCJLAK BIGKKEOICGL = 13;
-	repeated DGLNFLCMPKN EEOEDHCIEHA = 12;
-}

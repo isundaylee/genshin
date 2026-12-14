@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NOHOKLHHNKD.proto";
-
-message FEEMCGMMDCI {
-	repeated NOHOKLHHNKD DOPJDKEDCBN = 9;
-}

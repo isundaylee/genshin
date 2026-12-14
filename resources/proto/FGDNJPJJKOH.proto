@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BOMACPDEPID.proto";
-
-message FGDNJPJJKOH {
-	repeated BOMACPDEPID item_list = 15;
-	repeated uint32 IHFLGBGNAJE = 9;
-	int32 EJNINFFFKJP = 7;
-}

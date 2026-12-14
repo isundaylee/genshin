@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/DJNOKAEMJAI.proto";
-
-message NBNNHDFEEKN {
-	DJNOKAEMJAI DEOEEIAMGKE = 1;
-	uint32 FFHPDCIBKOD = 8;
-}

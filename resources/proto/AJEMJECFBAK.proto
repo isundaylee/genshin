@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NDJFLPJBAEJ.proto";
-
-message AJEMJECFBAK {
-	map<uint32,NDJFLPJBAEJ> HKPCCHJEOBL = 12;
-	uint32 LKOFKODPMGO = 15;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IGNBAHODBEE.proto";
-
-message AGOBLNGLDNP {
-	repeated int32 CBDKNDMEJJB = 11;
-	repeated IGNBAHODBEE DOPJDKEDCBN = 10;
-	int32 EJNINFFFKJP = 2;
-}

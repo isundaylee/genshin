@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/DDOFEKCBIIC.proto";
-
-message FGDFLECAMCC {
-	repeated DDOFEKCBIIC GCFFNLEKKJH = 12;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PCLLABLBNGA.proto";
-
-message BHCOHCCOLBE {
-	PCLLABLBNGA MDMMNLEEMDF = 1;
-}

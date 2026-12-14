@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JOKPHKNIFID.proto";
-
-message MCIACAGLLJH {
-	repeated JOKPHKNIFID KGMFMFGLLKA = 10;
-	repeated int64 PGCKHIGJBFE = 9;
-	bool KCFDPKKBECP = 3;
-}

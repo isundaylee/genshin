@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message LPJCPLLNDBC {
-	uint32 MPNJAOCKMAH = 14;
-	int32 EJNINFFFKJP = 9;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KNMPNCPBMMP.proto";
-
-message JAHGJBJDHGG {
-	KNMPNCPBMMP HMLFALPADMC = 10;
-	uint32 AGIDBEEINDE = 4;
-	uint32 KBNHDNPJJBH = 6;
-}

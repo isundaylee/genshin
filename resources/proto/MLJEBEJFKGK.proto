@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KPFOBLALBLC.proto";
-
-message MLJEBEJFKGK {
-	uint64 IHGJLFCGFIN = 15;
-	KPFOBLALBLC DAAKPCOABEP = 9;
-}

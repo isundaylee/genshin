@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HFFFCNEFIKM.proto";
-
-message NEONEKMNODC {
-	HFFFCNEFIKM NPFFLKNKFND = 15;
-	uint32 AGIDBEEINDE = 1;
-}

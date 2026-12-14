@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KDEHCGJAGFJ.proto";
-
-message BCAPEDIAEIO {
-	KDEHCGJAGFJ FGFLJIAEMLJ = 15;
-	KDEHCGJAGFJ GJEBAJAJPII = 13;
-}

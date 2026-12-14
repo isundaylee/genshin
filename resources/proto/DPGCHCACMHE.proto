@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MAODFHOMKOB.proto";
-
-message DPGCHCACMHE {
-	int32 EJNINFFFKJP = 7;
-	MAODFHOMKOB IMIOGMDOKCB = 8;
-}

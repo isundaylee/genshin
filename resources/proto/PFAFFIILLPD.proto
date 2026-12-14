@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message PFAFFIILLPD {
-	int32 EJNINFFFKJP = 5;
-	uint32 MPNJAOCKMAH = 15;
-}

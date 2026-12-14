@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CCNNIDMJLJN.proto";
-
-message ECLLGGPFAGL {
-	repeated CCNNIDMJLJN KIKEOBNGPPO = 4;
-	bool JHNBPLFCBAJ = 10;
-}

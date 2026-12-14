@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NJPKDAPLJFB.proto";
-
-message AFFNLBAJIAL {
-	NJPKDAPLJFB ADKGODGCHND = 4;
-	bool HHHGMCFKGIF = 13;
-}

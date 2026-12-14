@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/ABDNLACDCNI.proto";
-
-message KMEDIHGPBPH {
-	map<uint32,ABDNLACDCNI> GDINBILAIMF = 11;
-	uint32 LKOFKODPMGO = 6;
-}

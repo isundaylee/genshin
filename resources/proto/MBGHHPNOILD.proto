@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JENOCMLCHOK.proto";
-
-message MBGHHPNOILD {
-	repeated JENOCMLCHOK GLHKOPMFGGN = 11;
-}

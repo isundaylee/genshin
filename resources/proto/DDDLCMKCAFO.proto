@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/FNLOEBIAJIE.proto";
-
-message DDDLCMKCAFO {
-	FNLOEBIAJIE FCIIBBAJIBK = 11;
-}

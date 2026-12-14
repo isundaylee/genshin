@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/ILJBEKEGPIF.proto";
-
-message JDMGFCIPNIN {
-	repeated ILJBEKEGPIF MHLENCLFCKN = 7;
-	repeated ILJBEKEGPIF BGIPCECAJJH = 11;
-}

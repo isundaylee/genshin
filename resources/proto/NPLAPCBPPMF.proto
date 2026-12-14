@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message NPLAPCBPPMF {
-	uint32 BBPGIJFJHEN = 1;
-	uint32 avatar_id = 14;
-}

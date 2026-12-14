@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/BHDNHBGEAEH.proto";
-
-message PNPKJDMLBLP {
-	map<uint32,BHDNHBGEAEH> IDDOABLMBLP = 8;
-}

@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message HEIFPJAMBIG {
-	int32 EJNINFFFKJP = 2;
-	uint64 guid = 3;
-}

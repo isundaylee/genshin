@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MBIMHNFDGHN.proto";
-
-message LDEONBCFIBM {
-	MBIMHNFDGHN BELACGKAHLM = 2;
-	uint32 AGIDBEEINDE = 6;
-}

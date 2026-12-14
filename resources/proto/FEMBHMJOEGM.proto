@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KOGANDHHOCG.proto";
-
-message FEMBHMJOEGM {
-	repeated KOGANDHHOCG KABODNMEGEK = 1;
-	uint32 GHDCFEHNMNO = 6;
-	uint32 KICINEKPPJO = 7;
-}

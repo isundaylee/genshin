@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HJOPPFKLDNK.proto";
-
-message BMEBPGEHEED {
-	repeated HJOPPFKLDNK PHNLNOIEELC = 7;
-	repeated HJOPPFKLDNK EGIIJIDBAML = 15;
-	repeated HJOPPFKLDNK MGCJIAJMCLI = 8;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OGKDEHBNJLM.proto";
-
-message PGLADLKPLED {
-	OGKDEHBNJLM DBDNMHCJFOC = 14;
-	uint32 FINAHGLFHAG = 9;
-}

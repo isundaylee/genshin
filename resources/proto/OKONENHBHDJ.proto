@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CLMNDAFKLEL.proto";
-
-message OKONENHBHDJ {
-	repeated CLMNDAFKLEL BAGJBBKNADL = 1;
-}

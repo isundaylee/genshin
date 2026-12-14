@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PFPOMOPLLNM.proto";
-
-message JDLIDDKIPCN {
-	PFPOMOPLLNM MNPOIILNKOB = 10;
-}

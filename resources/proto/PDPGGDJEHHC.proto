@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OLHEKLKENDN.proto";
-
-message PDPGGDJEHHC {
-	repeated OLHEKLKENDN KABODNMEGEK = 13;
-	int32 EJNINFFFKJP = 15;
-	uint32 FCPANCMAOIE = 9;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-message FOFJJMHPOLB {
-	uint64 DDBHGOEEOHB = 14;
-	int32 EJNINFFFKJP = 15;
-	bool is_locked = 5;
-}

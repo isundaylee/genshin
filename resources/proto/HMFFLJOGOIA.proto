@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IJPADIGMNPH.proto";
-
-message HMFFLJOGOIA {
-	repeated IJPADIGMNPH HJOBNJHNPNL = 12;
-	float EKLJIJGDKJO = 11;
-}

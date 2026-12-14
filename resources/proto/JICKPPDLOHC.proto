@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message JICKPPDLOHC {
-	uint32 item_id = 1;
-	uint32 OFIPBEGGHCD = 2;
-}

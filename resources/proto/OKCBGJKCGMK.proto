@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LCCNNIPFKNE.proto";
-
-message OKCBGJKCGMK {
-	LCCNNIPFKNE JEAOFAGMKOF = 9;
-	bool LDCNPDKABAL = 11;
-	int32 EJNINFFFKJP = 4;
-}

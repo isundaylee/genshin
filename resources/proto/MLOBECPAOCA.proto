@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/NGOFPEOLOPF.proto";
-
-message MLOBECPAOCA {
-	NGOFPEOLOPF BDALEDOAHFA = 2;
-	uint32 BHGDNCIOJDJ = 4;
-}

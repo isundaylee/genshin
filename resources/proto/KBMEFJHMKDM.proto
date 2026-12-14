@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/DCDCNNPIFFK.proto";
-
-message KBMEFJHMKDM {
-	DCDCNNPIFFK FBFDAKLPEFB = 1;
-	int32 EJNINFFFKJP = 7;
-}

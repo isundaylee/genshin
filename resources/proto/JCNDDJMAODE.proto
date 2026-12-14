@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message JCNDDJMAODE {
-	int32 EJNINFFFKJP = 9;
-	uint32 AJJEBLPNAHP = 4;
-}

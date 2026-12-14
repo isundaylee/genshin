@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/MLCLBOEKHNE.proto";
-
-message HCLPKLCNICC {
-	MLCLBOEKHNE EILNENALNFD = 11;
-}

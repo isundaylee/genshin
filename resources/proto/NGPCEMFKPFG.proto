@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/HGDJMICKHAK.proto";
-
-message NGPCEMFKPFG {
-	HGDJMICKHAK PKCBBBHCKKI = 4;
-	int32 EJNINFFFKJP = 6;
-}

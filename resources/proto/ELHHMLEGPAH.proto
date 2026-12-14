@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/Item.proto";
-import "genshin/packet/proto/StoreType.proto";
-
-message ELHHMLEGPAH {
-	repeated Item item_list = 12;
-	StoreType store_type = 10;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/FIJDALPGDCN.proto";
-
-message ACDCJIGIIFI {
-	repeated FIJDALPGDCN FHCFDLFLKNO = 11;
-	int32 EJNINFFFKJP = 7;
-}

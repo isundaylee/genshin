@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OMBEIFNNEDF.proto";
-
-message EBGLEGGDNIP {
-	OMBEIFNNEDF JFLCMBGBMJC = 9;
-	bool DNHKPDBLDFH = 2;
-}

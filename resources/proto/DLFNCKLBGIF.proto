@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message DLFNCKLBGIF {
-	uint32 IIMIOLENBLE = 13;
-}

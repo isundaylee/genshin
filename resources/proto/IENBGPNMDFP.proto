@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/LONMFJNLDAE.proto";
-
-message IENBGPNMDFP {
-	repeated LONMFJNLDAE FALCMEDIKOJ = 3;
-}

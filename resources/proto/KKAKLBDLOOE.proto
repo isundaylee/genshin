@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/EKIJBCDEBID.proto";
-
-message KKAKLBDLOOE {
-	repeated EKIJBCDEBID BAGJBBKNADL = 9;
-}

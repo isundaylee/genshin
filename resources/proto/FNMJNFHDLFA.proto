@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/IODEJFJNICP.proto";
-
-message FNMJNFHDLFA {
-	repeated IODEJFJNICP BAGJBBKNADL = 6;
-	repeated uint32 LGCBFNJNGPD = 7;
-}

@@ -1,5 +1,0 @@
-syntax = "proto3";
-
-message NOCKPCBIPCE {
-	uint32 CJOKFLDEFMB = 10;
-}

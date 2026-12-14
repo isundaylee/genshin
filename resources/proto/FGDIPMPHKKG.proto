@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/FDPMMPGALAD.proto";
-
-message FGDIPMPHKKG {
-	repeated FDPMMPGALAD BAGJBBKNADL = 7;
-}

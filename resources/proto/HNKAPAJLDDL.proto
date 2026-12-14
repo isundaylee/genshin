@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KDEHCGJAGFJ.proto";
-
-message HNKAPAJLDDL {
-	KDEHCGJAGFJ OIPCDLONDGP = 11;
-	repeated int32 PMEDEININBJ = 9;
-	uint32 AGIDBEEINDE = 14;
-}

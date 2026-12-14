@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/OMBEIFNNEDF.proto";
-
-message LPKLDJKFMDA {
-	repeated OMBEIFNNEDF OIIKCCBDEOK = 8;
-	uint32 OJJDDAJBNMK = 6;
-}

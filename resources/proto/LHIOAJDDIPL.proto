@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/DBEMGMELLHO.proto";
-
-message LHIOAJDDIPL {
-	DBEMGMELLHO CDBFPFOJBIJ = 12;
-	uint32 MBBKAENBCKD = 4;
-	uint32 ALKGNKPNKIJ = 15;
-}

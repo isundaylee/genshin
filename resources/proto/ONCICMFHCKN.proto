@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message ONCICMFHCKN {
-	uint64 guid = 15;
-	int32 EJNINFFFKJP = 14;
-}

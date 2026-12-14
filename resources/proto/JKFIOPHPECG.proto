@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message JKFIOPHPECG {
-	string JFAAMLFPKNM = 2;
-	int32 EJNINFFFKJP = 12;
-}

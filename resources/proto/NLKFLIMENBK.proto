@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CJEIMOKENAM.proto";
-
-message NLKFLIMENBK {
-	CJEIMOKENAM PJMIHEEDBDB = 15;
-	int32 EJNINFFFKJP = 5;
-}

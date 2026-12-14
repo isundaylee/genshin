@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JICKPPDLOHC.proto";
-
-message HMFKPODOEBC {
-	repeated JICKPPDLOHC BNJOJBOPMFJ = 5;
-	map<uint64,uint32> ANHCGHNLBNE = 7;
-	uint32 ADJNOLPLKOA = 13;
-}

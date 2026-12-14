@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PEIJAJNGGOE.proto";
-
-message HDCFBPPBPLF {
-	repeated PEIJAJNGGOE avatar_list = 9;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/PropValue.proto";
-import "genshin/packet/proto/KBGFFPMOLNP.proto";
-
-message AFGCPBKLHMB {
-	map<uint32,PropValue> prop_map = 12;
-	KBGFFPMOLNP EFBHADIMHNF = 14;
-}

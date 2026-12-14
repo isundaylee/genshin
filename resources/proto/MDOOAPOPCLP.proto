@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/CKLEEGMPDGN.proto";
-
-message MDOOAPOPCLP {
-	int32 EJNINFFFKJP = 12;
-	CKLEEGMPDGN AGMHMDHEFKD = 14;
-}

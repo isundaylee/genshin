@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/KAPLJMBLBME.proto";
-
-message NFILMAGDNGJ {
-	repeated KAPLJMBLBME BAGJBBKNADL = 10;
-	bool OADMKDGJLAM = 12;
-}

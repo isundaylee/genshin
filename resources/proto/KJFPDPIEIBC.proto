@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-import "genshin/packet/proto/JPKEGGHAECG.proto";
-
-message KJFPDPIEIBC {
-	repeated JPKEGGHAECG BEJPDEHPPGL = 13;
-	int32 EJNINFFFKJP = 5;
-}

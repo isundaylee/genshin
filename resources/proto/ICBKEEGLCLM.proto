@@ -1,6 +1,0 @@
-syntax = "proto3";
-
-message ICBKEEGLCLM {
-	uint32 LCHBEAHGHEO = 5;
-	int32 EJNINFFFKJP = 12;
-}
